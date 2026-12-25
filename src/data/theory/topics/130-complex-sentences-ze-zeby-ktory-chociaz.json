@@ -1,0 +1,52 @@
+{
+	"n": 130,
+	"slug": "130-complex-sentences-ze-zeby-ktory-chociaz",
+	"title": {
+		"en": "Complex sentences: że, żeby, który, chociaż",
+		"ua": "Складні речення: że, żeby, który, chociaż"
+	},
+	"short": {
+		"en": "A complex sentence has a main clause and a clause that depends on it. Że says what someone knows, thinks or says: Wiem, że masz rację (I know that you are right). Żeby shows a purpose or a wish: Uczę się, żeby zdać test (I study in order to pass the test). Który describes a noun: To jest dom, który lubię (This is the house that I like). Chociaż means \"although\". Polish puts a comma before all these words.",
+		"ua": "Складне речення має головну частину та залежну від неї. Że передає, що хтось знає, думає чи каже: «Wiem, że masz rację» (я знаю, що ти маєш рацію). Żeby означає мету або бажання: «Uczę się, żeby zdać test» (вчуся, щоб скласти тест). Który описує іменник: «To jest dom, który lubię» (це будинок, який я люблю). Chociaż означає «хоча». Перед усіма цими словами в польській ставлять кому."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Short sentences are enough to name things, but not to explain your opinion, aim or choice. With four words you can say what you think, why you go somewhere, which person you mean and what did not stop you. The traps for a Ukrainian are the comma, the form of który and the verb after żeby.",
+			"rules": "A dependent clause cannot stand alone: it completes the main one. Że introduces the content of a thought or message. Żeby introduces a purpose or what someone wants. Który joins a description to a noun. Chociaż (or choć) introduces something that might have prevented the action but did not: Chociaż padał deszcz, poszliśmy na spacer (although it was raining, we went for a walk). The dependent clause may come first or second, and a comma always separates it from the main clause. The same pattern exists in Ukrainian with «що», «щоб», «який» and «хоча», so the logic is familiar. The Polish words and forms are what you have to learn.",
+			"method": "Że follows verbs such as wiedzieć (know), myśleć (think), mówić (say): Myślę, że Ola jest w domu. Żeby plus the infinitive is used when one person does both actions: Przyszedłem, żeby ci pomóc (I came to help you). With two different people, żeby takes a form like the past tense, and the person ending joins żeby: żebym, żebyś, żeby, żebyśmy, żebyście, żeby. Mama chce, żebyś posprzątał (Mum wants you to tidy up; to a girl: posprzątała). Który changes like an adjective: który, która, które; plural którzy for groups with men, które for other groups. Mimo że means \"even though\" and the comma stands before mimo. With który the other cases are: któremu (to whom), przyjaciel, któremu pomagam (the friend whom I help), and o którym (about whom), film, o którym mówiłem (the film I talked about).",
+			"example": "First ask what the second part does. Content of a thought: że. Aim or wish: żeby. Description of a noun: który. An obstacle that did not work: chociaż. For który take the gender and number from the noun before the comma, and the case from the role inside its own clause: chłopiec, który śpiewa (he sings); chłopiec, którego znam (I know him); chłopiec, z którym gram (I play with him).",
+			"mistakes": "Task: join \"To są koledzy.\" and \"Spotkałem ich w parku.\" Solution: koledzy is a masculine personal plural. The verb spotkać takes the accusative (biernik), and for such nouns it is których. Answer: To są koledzy, których spotkałem w parku (These are the friends I met in the park). Try it: \"Mam siostrę. Ona mieszka w Gdańsku.\" (Answer: Mam siostrę, która mieszka w Gdańsku.) Second task: \"Uczę się polskiego. Chcę czytać polskie książki.\" One person and a purpose, so: Uczę się polskiego, żeby czytać polskie książki.",
+			"practice": "Do not say Chcę, że przyszedłeś: after chcieć use żeby: Chcę, żebyś przyszedł. Do not put the present or future after żeby: the form is przyszedł, not przyjdziesz. Ukrainian often joins a description with «що», but in standard written Polish use który. Do not forget the preposition: it stands before który, as in dom, w którym mieszkam. Sentences with a condition (jeśli, gdyby) are a separate topic.",
+			"related": "The conditional and sentences with gdyby (#111); The past: byłem, byłam, byliśmy, byłyśmy (#96); The masculine personal form: ci dobrzy uczniowie (#17)"
+		},
+		"ua": {
+			"idea": "Коротких речень досить, щоб назвати речі, але не щоб пояснити свою думку, мету чи вибір. Чотири слова дають змогу сказати, що ви думаєте, навіщо кудись ідете, про кого саме мовиться і що вам не завадило. Пастки для українця: кома, форма слова który та дієслово після żeby. Без таких слів оповідь звучить уривчасто: «Jestem w domu. Jestem chory. Nie idę na trening».",
+			"rules": "Залежна частина не стоїть сама: вона доповнює головну. Że вводить зміст думки чи повідомлення. Żeby вводить мету або те, чого хтось хоче. Który приєднує до іменника його опис. Chociaż (або choć) вводить те, що могло б завадити дії, але не завадило: «Chociaż padał deszcz, poszliśmy na spacer» (хоча йшов дощ, ми пішли на прогулянку). Залежна частина може стояти першою чи другою, і кома завжди відділяє її від головної. В українській є така сама будова зі словами «що», «щоб», «який» і «хоча», тому логіка вам знайома. Вивчити треба саме польські слова та форми.",
+			"method": "Że стоїть після дієслів wiedzieć (знати), myśleć (думати), mówić (казати): «Myślę, że Ola jest w domu». Żeby з інфінітивом уживають, коли обидві дії виконує та сама особа: «Przyszedłem, żeby ci pomóc» (я прийшов, щоб тобі допомогти). Коли особи різні, після żeby стоїть форма, як у минулому часі, а особове закінчення приєднується до żeby: żebym, żebyś, żeby, żebyśmy, żebyście, żeby. «Mama chce, żebyś posprzątał» (мама хоче, щоб ти прибрав; до дівчини: posprzątała). Który змінюється як прикметник: który, która, które; у множині którzy для груп із чоловіками, które для інших. Mimo że означає «незважаючи на те що», і кому ставлять перед mimo. Інші відмінки слова który: któremu у реченні «przyjaciel, któremu pomagam» (друг, якому я допомагаю), o którym у реченні «film, o którym mówiłem» (фільм, про який я говорив).",
+			"example": "Спершу запитайте, що робить друга частина. Зміст думки: że. Мета або бажання: żeby. Опис іменника: który. Перешкода, яка не спрацювала: chociaż. Для który рід і число беріть від іменника перед комою, а відмінок від ролі у своїй частині: «chłopiec, który śpiewa» (він співає); «chłopiec, którego znam» (я його знаю); «chłopiec, z którym gram» (я з ним граю). Щоб перевірити вибір, перекладіть головну частину й поставте від неї запитання: про що знаю, навіщо прийшов, який саме хлопець, попри що пішли.",
+			"mistakes": "Завдання: з’єднайте «To są koledzy» та «Spotkałem ich w parku». Розв’язання: koledzy є чоловічоособовою множиною. Дієслово spotkać вимагає знахідного відмінка (biernik), а для таких іменників це форма których. Відповідь: «To są koledzy, których spotkałem w parku» (це товариші, яких я зустрів у парку). Спробуйте самі: «Mam siostrę. Ona mieszka w Gdańsku». (Відповідь: Mam siostrę, która mieszka w Gdańsku.) Друге завдання: «Uczę się polskiego. Chcę czytać polskie książki» (я вчу польську, хочу читати польські книжки). Особа одна, є мета, тому: «Uczę się polskiego, żeby czytać polskie książki».",
+			"practice": "Не кажіть «Chcę, że przyszedłeś»: після chcieć потрібне żeby: «Chcę, żebyś przyszedł» (хочу, щоб ти прийшов). Після żeby не ставлять теперішній чи майбутній час: правильно przyszedł, а не przyjdziesz. Українською опис часто приєднують словом «що», а в літературній польській письмовій мові вживайте który. Не губіть прийменник: він стоїть перед który, як у «dom, w którym mieszkam» (будинок, у якому я живу). Речення з умовою (jeśli, gdyby) є окремою темою.",
+			"related": "Умовний спосіб і речення з gdyby (#111); Минулий час: byłem, byłam, byliśmy, byłyśmy (#96); Чоловічоособова форма: ci dobrzy uczniowie (#17)"
+		}
+	}
+}

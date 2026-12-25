@@ -1,0 +1,52 @@
+{
+	"n": 153,
+	"slug": "153-health-and-sport",
+	"title": {
+		"en": "Health and sport",
+		"ua": "Здоров’я та спорт"
+	},
+	"short": {
+		"en": "This topic helps you name parts of the body, tell a doctor what is wrong and talk about healthy habits and sport. Boli mnie gardło (my throat hurts). Mam gorączkę i katar (I have a fever and a runny nose). Lekarka wypisuje receptę (the doctor writes a prescription). To stay healthy, śpij długo i pij dużo wody (sleep long and drink plenty of water). Po szkole gramy w siatkówkę (after school we play volleyball).",
+		"ua": "Ця тема допомагає назвати частини тіла, пояснити лікареві, що турбує, і поговорити про здорові звички та спорт. «Boli mnie gardło» (у мене болить горло). «Mam gorączkę i katar» (у мене жар і нежить). «Lekarka wypisuje receptę» (лікарка виписує рецепт). Щоб бути здоровим, «śpij długo i pij dużo wody» (довго спи й пий багато води). «Po szkole gramy w siatkówkę» (після школи ми граємо у волейбол)."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "If you feel unwell on a trip, you must explain the problem quickly and understand the advice. Health and sport also appear in everyday conversations and school texts about a healthy way of life. Polish builds the phrase about pain differently from a simple translation, so it needs practice.",
+			"rules": "To say that something hurts, Polish makes the part of the body the subject, and the person stands in the accusative: boli mnie głowa (my head hurts), bolą go zęby (his teeth hurt). The verb agrees with the body part, not with the person. Other complaints are named with mieć: mam kaszel (I have a cough). With sports, games take grać w and the accusative, and many activities have their own verb: pływać (to swim), biegać (to run). The past works the same way: bolała mnie głowa, bolało mnie gardło, bolały mnie zęby.",
+			"method": "Body: głowa, gardło (throat), brzuch (stomach), ząb, zęby (tooth, teeth), ucho, uszy (ear, ears), plecy (back, plural only), ręka, noga, kolano (knee), palec (finger, toe). Symptoms: gorączka (fever), katar (runny nose), kaszel (cough), przeziębienie (a cold), dreszcze (shivers), złamać rękę (to break an arm), skręcić nogę (to sprain an ankle or leg). At the doctor's: przychodnia (clinic), lekarz, lekarka, dentysta, wizyta (appointment), badać (to examine), recepta (prescription), apteka (pharmacy), zwolnienie (sick note). Habits: wysypiać się (to get enough sleep), ćwiczyć (to exercise), zdrowo się odżywiać (to eat healthily), myć ręce. Sport: drużyna (team), trener, mecz, zawody (competition), wygrać, przegrać, jeździć na rowerze, na nartach, na łyżwach.",
+			"example": "At the doctor's answer the question Co panu dolega? or Co pani dolega? (what is the matter?). First say what hurts, then since when and then other symptoms: Od wczoraj boli mnie gardło i mam gorączkę. For advice use the imperative or powinieneś and powinnaś with an infinitive: Powinnaś leżeć w łóżku (you should stay in bed). To book a visit say umówić się na wizytę. The doctor may give short commands: Proszę otworzyć usta (open your mouth), Proszę głęboko oddychać (breathe deeply). To wish a sick friend well, say Wracaj do zdrowia (get well soon).",
+			"mistakes": "Task: choose the right form. Po biegu ___ mnie nogi. The choices are boli and bolą. Solution: the subject is nogi, a plural noun, so the verb must be plural. The person, mnie, does not change the verb. Answer: bolą. Try it: Tomek ma katar i ___ go głowa. (Answer: boli.)",
+			"practice": "Say boli mnie, not boli mi. A prescription is recepta, while a cooking recipe is przepis. Zawody means a competition, not factories. Grać takes w before a game: grać w piłkę nożną. Przeziębić się is to catch a cold, and być przeziębionym is to have one. Plecy has no singular form. Do not mix up lekarz, a doctor, with lekarstwo, a medicine.",
+			"related": "The accusative (biernik) (#23); The imperative: zrób, zróbmy, niech (#108); Impersonal sentences: zrobiono, mówi się, można, trzeba (#118)"
+		},
+		"ua": {
+			"idea": "Якщо в дорозі стане зле, треба швидко пояснити, у чому проблема, і зрозуміти пораду. Про здоров’я та спорт також часто говорять у побуті й пишуть у шкільних текстах про здоровий спосіб життя. Фраза про біль у польській побудована інакше, ніж українська, тому її треба потренувати.",
+			"rules": "Щоб сказати, що щось болить, польською роблять частину тіла підметом, а людину ставлять у знахідному відмінку (biernik): «boli mnie głowa» (у мене болить голова), «bolą go zęby» (у нього болять зуби). Дієслово узгоджується з частиною тіла, а не з людиною. Інші скарги називають із mieć: «mam kaszel» (у мене кашель). У спорті ігри вживають з grać w і знахідним, а багато занять мають власне дієслово: pływać (плавати), biegać (бігати). У минулому часі так само: «bolała mnie głowa», «bolało mnie gardło», «bolały mnie zęby».",
+			"method": "Тіло: głowa (голова), gardło (горло), brzuch (живіт), ząb, zęby (зуб, зуби), ucho, uszy (вухо, вуха), plecy (спина, лише множина), ręka (рука), noga (нога), kolano (коліно), palec (палець). Симптоми: gorączka (жар), katar (нежить), kaszel (кашель), przeziębienie (застуда), dreszcze (дрижаки), złamać rękę (зламати руку), skręcić nogę (вивихнути ногу). У лікаря: przychodnia (поліклініка), lekarz, lekarka, dentysta, wizyta (візит), badać (оглядати), recepta (рецепт на ліки), apteka (аптека), zwolnienie (довідка про хворобу). Звички: wysypiać się (висипатися), ćwiczyć (тренуватися), zdrowo się odżywiać (здорово харчуватися), myć ręce (мити руки). Спорт: drużyna (команда), trener, mecz, zawody (змагання), wygrać (виграти), przegrać (програти), jeździć na rowerze, na nartach, na łyżwach (кататися на велосипеді, лижах, ковзанах).",
+			"example": "У лікаря відповідайте на запитання «Co panu dolega?» чи «Co pani dolega?» (що вас турбує?). Спершу скажіть, що болить, потім відколи й далі інші симптоми: «Od wczoraj boli mnie gardło i mam gorączkę». Для поради вживають наказовий спосіб або powinieneś і powinnaś з інфінітивом: «Powinnaś leżeć w łóżku» (тобі треба лежати в ліжку). Записатися на прийом означає «umówić się na wizytę». Лікар може давати короткі прохання: «Proszę otworzyć usta» (відкрийте рота), «Proszę głęboko oddychać» (дихайте глибоко). Щоб побажати хворому другові одужання, кажуть «Wracaj do zdrowia» (одужуй).",
+			"mistakes": "Завдання: виберіть форму в реченні «Po biegu ___ mnie nogi»: boli чи bolą. Розв’язання: підметом є nogi, іменник у множині, тому й дієслово має бути в множині. Особа mnie форму дієслова не змінює. Відповідь: bolą. Спробуйте самі: «Tomek ma katar i ___ go głowa». (Відповідь: boli.)",
+			"practice": "Правильно «boli mnie», а не «boli mi». Рецепт на ліки це recepta, а кулінарний рецепт це przepis. Zawody означає змагання, а не заводи. Перед назвою гри стоїть w: «grać w piłkę nożną». Przeziębić się означає застудитися, а być przeziębionym бути застудженим. Слово plecy не має однини. Не плутайте lekarz (лікар) із lekarstwo (ліки).",
+			"related": "Знахідний відмінок (biernik) (#23); Наказовий спосіб: zrób, zróbmy, niech (#108); Безособові речення: zrobiono, mówi się, można, trzeba (#118)"
+		}
+	}
+}

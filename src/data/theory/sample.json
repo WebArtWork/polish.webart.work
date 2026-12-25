@@ -1,0 +1,12 @@
+{
+	"n": 2,
+	"slug": "002-the-polish-alphabet-digraphs-and-stress",
+	"title": {
+		"en": "The Polish alphabet, digraphs and stress",
+		"ua": "Польський алфавіт, буквосполучення та наголос"
+	},
+	"short": {
+		"en": "Polish is written with the Latin alphabet of 32 letters. Some letters carry marks (ą, ć, ę, ł, ń, ó, ś, ź, ż), and some sounds are written with two letters: ch, cz, dz, dź, dż, rz, sz. An i after a consonant often makes it soft, as in «ciocia» (aunt). The stress usually falls on the second syllable from the end: «szkoła», «wakacje». Once you know these rules, you can read almost any Polish word aloud.",
+		"ua": "Польською пишуть латинською абеткою з 32 букв. Частина букв має значки (ą, ć, ę, ł, ń, ó, ś, ź, ż), а деякі звуки позначають двома буквами: ch, cz, dz, dź, dż, rz, sz. Буква i після приголосного часто робить його м’яким, як у слові «ciocia» (тітка). Наголос зазвичай падає на другий склад від кінця: «szkoła» (школа), «wakacje» (канікули). Знаючи ці правила, можна прочитати вголос майже будь-яке польське слово."
+	}
+}

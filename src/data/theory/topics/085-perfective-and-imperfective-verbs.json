@@ -1,0 +1,52 @@
+{
+	"n": 85,
+	"slug": "085-perfective-and-imperfective-verbs",
+	"title": {
+		"en": "Perfective and imperfective verbs",
+		"ua": "Доконаний і недоконаний вид"
+	},
+	"short": {
+		"en": "Almost every Polish verb has an aspect. An imperfective verb shows an action in progress or repeated: czytać, robić. A perfective verb shows one finished action with a result: przeczytać, zrobić. Only imperfective verbs have a present tense. The perfective forms that look like the present mean the future: przeczytam (I will read it through).",
+		"ua": "Майже кожне польське дієслово має вид. Дієслово недоконаного виду означає дію в процесі або повторювану: czytać, robić. Дієслово доконаного виду означає одну завершену дію з результатом: przeczytać, zrobić. Теперішній час мають лише дієслова недоконаного виду. Форми доконаного, схожі на теперішні, означають майбутнє: «przeczytam» (прочитаю)."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "A verb in the wrong aspect changes the meaning: czytałem książkę says that I was busy reading, przeczytałem książkę says that I finished it. Ukrainian has aspect too, so the idea is familiar, but the pairs are not always the same.",
+			"rules": "An imperfective verb answers co robić (what to be doing): a process, a habit, a repeated action. A perfective verb answers co zrobić (what to get done): a single action seen as a whole, often with a result. Pairs name the same action in two ways. The two verbs of a pair usually have the same basic meaning, so a dictionary often gives them together. Compare: Wieczorem pisałem list (I spent time on it) and Wieczorem napisałem list (the letter is ready). The same contrast appears in requests: Pisz wyraźnie is a general rule, Napisz do mnie asks for one action.",
+			"method": "Pairs with a prefix: robić, zrobić; pisać, napisać; czytać, przeczytać; jeść, zjeść; pić, wypić; rysować, narysować; myć, umyć. Pairs with a suffix or a stem change: kupować, kupić; dawać, dać; otwierać, otworzyć; zamykać, zamknąć; pomagać, pomóc; spotykać, spotkać. Pairs from different roots: brać, wziąć; mówić, powiedzieć; widzieć, zobaczyć. Imperfective tenses: present (czytam), past (czytałem), compound future (będę czytać or będę czytał). Perfective tenses: past (przeczytałem) and simple future (przeczytam). Words such as codziennie, często, zawsze, długo go with the imperfective; nagle, w końcu, w ciągu godziny often go with the perfective. The past of both aspects has the same endings: robiłem, zrobiłem for a man, robiłam, zrobiłam for a woman. After the words zaczynać, kończyć and przestać only the imperfective infinitive is used: zaczynam czytać, kończę pisać, przestał padać.",
+			"example": "Ask what matters in the sentence. If it is the process, the duration or the habit, take the imperfective. If it is the result of one action, take the perfective. Then check the tense: for the future of a process use będę with the imperfective, for a finished result use the simple perfective form. Questions of time help: after How long? expect the imperfective (czytał dwie godziny), after In what time? expect the perfective (przeczytał w dwie godziny). Several finished actions one after another are perfective: wstał, umył się i wyszedł.",
+			"mistakes": "Task: choose the verb: \"Wczoraj przez dwie godziny (czytałem, przeczytałem) gazetę, a potem (kładłem, położyłem) ją na stole.\" Solution: two hours shows duration, so czytałem. Putting down the paper is one finished action, so położyłem. Answer: czytałem, położyłem. Try it: \"Codziennie (piję, wypiję) mleko.\" (Answer: piję.)",
+			"practice": "Never say będę przeczytać: będę goes only with imperfective verbs. A perfective form like zrobię is not a present tense: it means I will do it. A prefix can also change the meaning: pisać, przepisać (copy), podpisać (sign). Past forms do not show alone whether the action was long: look at the whole sentence. The full list of pairs cannot be derived by one rule, so learn verbs in pairs. Do not translate word by word: Ukrainian «купувати» is kupować, and «купити» is kupić, although the Polish prefix or suffix is often different from the one you expect.",
+			"related": "The future: simple and compound (#101); The past: byłem, byłam, byliśmy, byłyśmy (#96); The present: four conjugations (#80)"
+		},
+		"ua": {
+			"idea": "Неправильний вид змінює зміст: «czytałem książkę» (я читав книжку) говорить, що я був зайнятий читанням, а «przeczytałem książkę» (я прочитав книжку), що я її закінчив. В українській теж є вид, тож ідея знайома, але видові пари не завжди однакові.",
+			"rules": "Дієслово недоконаного виду відповідає на запитання «co robić?» (що робити?): процес, звичка, повторювана дія. Дієслово доконаного виду відповідає на «co zrobić?» (що зробити?): одна дія як ціле, часто з результатом. Пара називає ту саму дію двома способами. Два дієслова пари зазвичай мають те саме основне значення, тому словники часто подають їх разом. Порівняйте: «Wieczorem pisałem list» (увечері я писав листа, тобто був цим зайнятий) і «Wieczorem napisałem list» (увечері я написав листа, і він готовий). Те саме є в проханнях: «Pisz wyraźnie» (пиши розбірливо) це загальне правило, а «Napisz do mnie» (напиши мені) просить про одну дію.",
+			"method": "Пари з префіксом: robić, zrobić; pisać, napisać; czytać, przeczytać; jeść, zjeść; pić, wypić; rysować, narysować; myć, umyć. Пари з суфіксом або зміною основи: kupować, kupić (купувати, купити); dawać, dać; otwierać, otworzyć; zamykać, zamknąć; pomagać, pomóc; spotykać, spotkać. Пари з різних коренів: brać, wziąć (брати, взяти); mówić, powiedzieć (говорити, сказати); widzieć, zobaczyć (бачити, побачити). Часи недоконаного виду: теперішній (czytam), минулий (czytałem), складений майбутній (będę czytać або będę czytał). Часи доконаного: минулий (przeczytałem) і простий майбутній (przeczytam). Слова codziennie, często, zawsze, długo поєднуються з недоконаним; nagle, w końcu, w ciągu godziny часто з доконаним. Минулий час обох видів має ті самі закінчення: robiłem, zrobiłem для чоловіка, robiłam, zrobiłam для жінки. Після дієслів zaczynać (починати), kończyć (закінчувати) та przestać (перестати) вживають лише інфінітив недоконаного виду: «zaczynam czytać», «kończę pisać», «przestał padać» (перестав падати).",
+			"example": "Запитайте, що в реченні важливо. Якщо процес, тривалість або звичка, беріть недоконаний вид. Якщо результат однієї дії, беріть доконаний. Потім перевірте час: для майбутнього процесу вживають będę з недоконаним, а для завершеного результату просту доконану форму. Допомагають запитання про час: «як довго?» веде до недоконаного виду («czytał dwie godziny», читав дві години), а «за який час?» до доконаного («przeczytał w dwie godziny», прочитав за дві години). Кілька завершених дій одна за одною передають доконаним видом: «wstał, umył się i wyszedł» (встав, умився й вийшов).",
+			"mistakes": "Завдання: виберіть дієслово: «Wczoraj przez dwie godziny (czytałem, przeczytałem) gazetę, a potem (kładłem, położyłem) ją na stole». Розв’язання: «przez dwie godziny» (дві години) означає тривалість, тому czytałem. Покласти газету означає одну завершену дію, тому położyłem. Відповідь: czytałem, położyłem. Спробуйте самі: «Codziennie (piję, wypiję) mleko». (Відповідь: piję.)",
+			"practice": "Не кажіть «będę przeczytać»: będę поєднується лише з дієсловами недоконаного виду. Форма на кшталт zrobię не є теперішнім часом: вона означає «зроблю». Префікс може змінити й значення: pisać, przepisać (переписати), podpisać (підписати). Сама форма минулого часу не показує, чи дія була довгою: читайте все речення. Одного правила для всіх пар немає, тому вчіть дієслова парами. Не перекладайте механічно: польські префікс і суфікс не завжди ті, яких ви чекаєте. Наприклад, «умитися» це umyć się, а «пообідати» це zjeść obiad.",
+			"related": "Майбутній час: простий і складений (#101); Минулий час: byłem, byłam, byliśmy, byłyśmy (#96); Теперішній час: чотири дієвідміни (#80)"
+		}
+	}
+}

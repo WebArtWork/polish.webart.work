@@ -1,0 +1,52 @@
+{
+	"n": 14,
+	"slug": "014-noun-gender-and-the-plural",
+	"title": {
+		"en": "Noun gender and the plural",
+		"ua": "Рід іменників і множина"
+	},
+	"short": {
+		"en": "Every Polish noun has a gender: masculine (ten dom), feminine (ta szkoła) or neuter (to okno). The ending often shows it, but Polish gender sometimes differs from Ukrainian: «ten problem», «ten program». For things, animals and women the plural usually ends in -y, -i or -e, and neuter nouns take -a: «dom, domy», «książka, książki», «nóż, noże», «okno, okna».",
+		"ua": "Кожен польський іменник має рід: чоловічий (ten dom), жіночий (ta szkoła) чи середній (to okno). Часто його видно із закінчення, але інколи рід не такий, як в українській: «ten problem», «ten program». Назви речей, тварин і жінок у множині зазвичай мають -y, -i або -e, а середній рід -a: «dom, domy», «książka, książki», «nóż, noże», «okno, okna»."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Gender decides the form of adjectives, pronouns and past verbs: «nowy dom», «nowa torba», «nowe okno». If you take the gender from Ukrainian, the whole phrase goes wrong. The plural is needed every time you talk about several things, for example when shopping or describing a room. Even the number «two» changes with gender: «dwa domy», but «dwie szkoły».",
+			"rules": "You find the gender by the ending of the dictionary form and check it with the demonstrative ten, ta or to. The plural is formed by changing the ending, sometimes also a vowel or consonant inside the word. In the plural, things, animals and women take te and the matching forms. Groups with men have special forms, called the masculine personal form, which is a separate topic. In the singular the adjective follows the noun too: masculine -y or -i («ten duży, tani zeszyt»), feminine -a («ta duża torba»), neuter -e («to duże łóżko»).",
+			"method": "Masculine: usually a consonant («dom», «stół», «pies»), and some words for men end in -a («tata», «kolega»). Feminine: usually -a or -i («mama», «pani»), and some words ending in a consonant: «noc», «rzecz», «mysz», «sól», «miłość». Neuter: -o, -e, -ę, -um («okno», «morze», «imię», «muzeum»). Plural after hard consonants: -y («kot, koty»); after k and g: -i («ptak, ptaki», «droga, drogi»); after soft and hardened consonants (ć, ś, ź, ń, l, j, c, cz, sz, ż, rz): often -e («koń, konie», «klucz, klucze», «ulica, ulice»). Some feminine words take -y or -i: «rzecz, rzeczy», «noc, noce», «kość, kości». Neuter: -a («morze, morza», «muzeum, muzea»), and «imię, imiona», «zwierzę, zwierzęta».",
+			"example": "First learn each new noun with ten, ta or to. If it ends in a consonant, do not guess: check feminine words such as «noc» or «mysz». For the plural, look at the last consonant and choose -y, -i or -e. Then listen for changes: «stół, stoły», «ząb, zęby», «pies, psy», «ręka, ręce», «dzień, dni». Finally add te before a plural noun of this type: «te nowe książki».",
+			"mistakes": "Task: put into the plural «ten nowy stół, ta czarna torba, to małe okno». Solution: stół is a thing, so the plural takes -y, and ó becomes o: «te nowe stoły». «torba» has a hard consonant before -a, so -y: «te czarne torby». «okno» is neuter, so -a: «te małe okna». Try it: give the plural of «klucz». (Answer: klucze.)",
+			"practice": "Compare with Ukrainian: «проблема» and «програма» are feminine, but «ten problem» and «ten program» are masculine. Also «аналіз» is masculine, but «ta analiza» is feminine, and «тінь» is feminine, but «ten cień» is masculine. Some plurals are irregular: «dziecko, dzieci», «oko, oczy», «ucho, uszy», «człowiek, ludzie». Do not say «ta problem» or «te domi». Some nouns exist only in the plural, for example «drzwi» (door) and «spodnie» (trousers), so we say «te nowe drzwi».",
+			"related": "The masculine personal form: ci dobrzy uczniowie (#17); Adjective endings (#48); The genitive (dopełniacz) (#20)"
+		},
+		"ua": {
+			"idea": "Від роду залежить форма прикметників, займенників і дієслів минулого часу: «nowy dom» (новий дім), «nowa torba» (нова сумка), «nowe okno» (нове вікно). Якщо перенести рід з української, зламається все словосполучення. Множина потрібна щоразу, коли йдеться про кілька речей, наприклад у крамниці чи під час опису кімнати. Навіть числівник «два» залежить від роду: «dwa domy» (два доми), але «dwie szkoły» (дві школи).",
+			"rules": "Рід визначають за закінченням словникової форми й перевіряють словами ten, ta, to. Множину утворюють зміною закінчення, інколи ще й голосного чи приголосного всередині слова. У множині речі, тварини та жінки поєднуються з te та відповідними формами. Для груп із чоловіками є окремі, чоловічоособові форми (rodzaj męskoosobowy), про них окрема тема. В однині прикметник теж узгоджується з іменником: чоловічий рід має -y чи -i («ten duży, tani zeszyt», великий дешевий зошит), жіночий -a («ta duża torba»), середній -e («to duże łóżko», велике ліжко).",
+			"method": "Чоловічий рід: зазвичай приголосний («dom», «stół», «pies»), а деякі назви чоловіків мають -a («tata», «kolega»). Жіночий рід: зазвичай -a або -i («mama», «pani»), а також деякі слова на приголосний: «noc», «rzecz», «mysz», «sól», «miłość» (любов). Середній рід: -o, -e, -ę, -um («okno», «morze», «imię», «muzeum»). Множина після твердих приголосних: -y («kot, koty»); після k і g: -i («ptak, ptaki», «droga, drogi»); після м’яких і стверділих (ć, ś, ź, ń, l, j, c, cz, sz, ż, rz): часто -e («koń, konie», «klucz, klucze», «ulica, ulice»). Частина слів жіночого роду має -y чи -i: «rzecz, rzeczy», «noc, noce», «kość, kości». Середній рід: -a («morze, morza», «muzeum, muzea»), а також «imię, imiona», «zwierzę, zwierzęta».",
+			"example": "Кожен новий іменник вчіть разом із ten, ta чи to. Якщо він закінчується на приголосний, не вгадуйте: перевірте, чи це не слово жіночого роду, як «noc» чи «mysz». Для множини дивіться на останній приголосний і вибирайте -y, -i або -e. Потім перевірте зміни: «stół, stoły», «ząb, zęby» (зуб, зуби), «pies, psy», «ręka, ręce», «dzień, dni». Перед множиною такого типу ставте te: «te nowe książki» (ці нові книжки).",
+			"mistakes": "Завдання: поставте в множину «ten nowy stół, ta czarna torba, to małe okno». Розв’язання: stół означає річ, тому множина має -y, а ó переходить в o: «te nowe stoły». У слові «torba» перед -a твердий приголосний, отже -y: «te czarne torby». «okno» середнього роду, тому -a: «te małe okna». Спробуйте самі: множина слова «klucz»? (Відповідь: klucze.)",
+			"practice": "Порівняйте з українською: «проблема» й «програма» жіночого роду, а «ten problem» і «ten program» чоловічого. Навпаки, «аналіз» чоловічого роду, а «ta analiza» жіночого; «тінь» жіночого, а «ten cień» чоловічого. Деякі множини неправильні: «dziecko, dzieci» (дитина, діти), «oko, oczy», «ucho, uszy», «człowiek, ludzie». Не кажіть «ta problem» чи «te domi». Деякі іменники мають лише множину, наприклад «drzwi» (двері) та «spodnie» (штани), тому кажуть «te nowe drzwi».",
+			"related": "Чоловічоособова форма: ci dobrzy uczniowie (#17); Відмінювання прикметників (#48); Родовий відмінок (dopełniacz) (#20)"
+		}
+	}
+}

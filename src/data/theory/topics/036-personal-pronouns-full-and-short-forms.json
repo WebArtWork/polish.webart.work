@@ -1,0 +1,52 @@
+{
+	"n": 36,
+	"slug": "036-personal-pronouns-full-and-short-forms",
+	"title": {
+		"en": "Personal pronouns: full and short forms",
+		"ua": "Особові займенники: повні та короткі форми"
+	},
+	"short": {
+		"en": "Some Polish pronouns have two forms. The short ones, mi, ci, cię, go, mu, carry no stress and never begin a sentence: Daj mi długopis. The full ones, mnie, tobie, ciebie, jego, jemu, are used at the beginning, for emphasis and after prepositions: dla mnie, do ciebie. After a preposition on, ona and oni take forms with n: do niego, z nią, o nich.",
+		"ua": "Деякі польські займенники мають дві форми. Короткі mi, ci, cię, go, mu не наголошуються й не починають речення: «Daj mi długopis» (дай мені ручку). Повні mnie, tobie, ciebie, jego, jemu вживають на початку, для наголошення та після прийменників: «dla mnie», «do ciebie». Після прийменника займенники on, ona, oni мають форми з n: «do niego», «z nią», «o nich»."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Pronouns appear in almost every dialogue. Ukrainian says «мені» in every position, but Polish chooses between mi and mnie. A wrong choice sounds strange at once, for example \"dla mi\".",
+			"rules": "A personal pronoun replaces a name or a noun and changes by case. In some cases there is a short unstressed form beside the full one. The short form leans on a neighboring word, usually the verb. The full form can carry stress, so it is used when the person is important: Ciebie zapraszam, a jego nie (I am inviting you, not him). Subject pronouns ja and ty are usually left out, because the verb ending shows the person: Jestem w domu.",
+			"method": "ja: genitive and accusative mnie, dative mi or mnie, instrumental mną, locative mnie. ty: genitive and accusative cię or ciebie, dative ci or tobie, instrumental tobą, locative tobie. on: genitive and accusative go, jego or niego; dative mu, jemu or niemu; instrumental and locative nim. ona: genitive jej, niej; dative jej, niej; accusative ją, nią; instrumental nią; locative niej. my and wy: nas, was; dative nam, wam; instrumental nami, wami. oni: ich, nich; dative im, nim; instrumental nimi. one and dzieci take je or nie in the accusative: widzę je. Go can stand for a person, an animal or a thing of masculine gender: Mam nowy telefon i bardzo go lubię (I have a new phone and I like it very much).",
+			"example": "First find the case that the verb or the preposition asks for. Then look for a preposition: if there is one, use the full form, and for he, she and they the form with n: bez niego, dla niej, u nich. If there is no preposition, ask whether the word starts the sentence or is stressed in a contrast: then the full form. Otherwise take the short form and put it near the verb, not first: Nie widzę go. Podoba mi się ten film.",
+			"mistakes": "Task: replace the names: \"Piszę do Marka. Lubię Marka. Dałam Markowi zeszyt.\" Solution: after do we need a full form with n: do niego. After lubić there is no preposition and no stress: lubię go. Dawać takes the dative, short form: dałam mu zeszyt. Answer: Piszę do niego. Lubię go. Dałam mu zeszyt. Try it: \"(Ja) jest zimno, a (ty)?\" (Answer: Mnie jest zimno, a tobie?)",
+			"practice": "Mnie in the genitive and accusative has no short form: Widzisz mnie? A short form at the beginning, such as \"Mi się podoba\", is heard in speech but is not accepted in the standard language: say Mnie się podoba or Podoba mi się. After a preposition never use mi, ci, go or mu. Do not forget n: \"z jim\" is wrong, say z nim. Possessive pronouns such as mój and twój are a different topic and are not covered here.",
+			"related": "The genitive (dopełniacz) (#20); The accusative (biernik) (#23); Pan, Pani, Państwo: polite address (#40)"
+		},
+		"ua": {
+			"idea": "Займенники є майже в кожному діалозі. Українською ми кажемо «мені» в будь-якому місці, а польською вибираємо між mi та mnie. Помилковий вибір одразу помітний, наприклад «dla mi».",
+			"rules": "Особовий займенник замінює ім’я чи іменник і змінюється за відмінками. У деяких відмінках поряд із повною є коротка ненаголошена форма. Вона «тулиться» до сусіднього слова, зазвичай до дієслова. Повна форма може мати наголос, тому її беруть, коли особа важлива: «Ciebie zapraszam, a jego nie» (тебе запрошую, а його ні). Займенники ja та ty як підмет зазвичай пропускають, бо особу видно із закінчення дієслова: «Jestem w domu».",
+			"method": "ja: родовий і знахідний mnie, давальний mi або mnie, орудний mną, місцевий mnie. ty: родовий і знахідний cię або ciebie, давальний ci або tobie, орудний tobą, місцевий tobie. on: родовий і знахідний go, jego або niego; давальний mu, jemu або niemu; орудний і місцевий nim. ona: родовий jej, niej; давальний jej, niej; знахідний ją, nią; орудний nią; місцевий niej. my та wy: nas, was; давальний nam, wam; орудний nami, wami. oni: ich, nich; давальний im, nim; орудний nimi. one та dzieci в знахідному мають je або nie: «widzę je» (бачу їх). Пам’ятайте, що go може означати і людину, і тварину, і річ чоловічого роду: «Mam nowy telefon i bardzo go lubię» (маю новий телефон і дуже його люблю).",
+			"example": "Спочатку з’ясуйте, якого відмінка вимагає дієслово чи прийменник. Далі подивіться, чи є прийменник: якщо є, беріть повну форму, а для «він», «вона», «вони» форму з n: «bez niego», «dla niej», «u nich». Якщо прийменника немає, запитайте, чи починає слово речення або чи є протиставлення: тоді повна форма. Інакше беріть коротку і ставте її біля дієслова, але не на початку: «Nie widzę go» (не бачу його), «Podoba mi się ten film» (мені подобається цей фільм).",
+			"mistakes": "Завдання: замініть імена: «Piszę do Marka. Lubię Marka. Dałam Markowi zeszyt». Розв’язання: після do потрібна повна форма з n: «do niego». Після lubić немає прийменника й наголосу: «lubię go». Дієслово dawać керує давальним, коротка форма: «dałam mu zeszyt». Відповідь: «Piszę do niego. Lubię go. Dałam mu zeszyt». Спробуйте самі: «(Ja) jest zimno, a (ty)?» (Відповідь: Mnie jest zimno, a tobie?)",
+			"practice": "У родовому й знахідному mnie не має короткої форми: «Widzisz mnie?» (бачиш мене?). Коротка форма на початку, як-от «Mi się podoba», трапляється в розмові, але в літературній мові її не приймають: кажіть «Mnie się podoba» або «Podoba mi się». Після прийменника не вживають mi, ci, go, mu. Не забувайте про n: «z jim» неправильно, треба «z nim». Присвійні займенники mój, twój є окремою темою, і тут вона не розглядається.",
+			"related": "Родовий відмінок (dopełniacz) (#20); Знахідний відмінок (biernik) (#23); Pan, Pani, Państwo: ввічливе звертання (#40)"
+		}
+	}
+}

@@ -1,0 +1,962 @@
+[
+	{
+		"id": "w144-1",
+		"theory": 144,
+		"group": "vocabulary-by-theme",
+		"word": "rodzice",
+		"translation": "батьки (мама й тато)",
+		"example": "Moi *rodzice*, czyli mama i tata, pracują w szkole."
+	},
+	{
+		"id": "w144-2",
+		"theory": 144,
+		"group": "vocabulary-by-theme",
+		"word": "rodzeństwo",
+		"translation": "брати й сестри",
+		"example": "Jestem jedynakiem, więc nie mam *rodzeństwa*."
+	},
+	{
+		"id": "w144-3",
+		"theory": 144,
+		"group": "vocabulary-by-theme",
+		"word": "babcia, babcie",
+		"translation": "бабуся",
+		"example": "Mama mojej mamy to moja *babcia*."
+	},
+	{
+		"id": "w144-4",
+		"theory": 144,
+		"group": "vocabulary-by-theme",
+		"word": "dziadkowie",
+		"translation": "дідусь і бабуся",
+		"example": "Babcia i dziadek to moi *dziadkowie*."
+	},
+	{
+		"id": "w144-5",
+		"theory": 144,
+		"group": "vocabulary-by-theme",
+		"word": "ciocia, ciocie",
+		"translation": "тітка",
+		"example": "Siostra mojego taty to moja *ciocia*."
+	},
+	{
+		"id": "w144-6",
+		"theory": 144,
+		"group": "vocabulary-by-theme",
+		"word": "wujek, wujkowie",
+		"translation": "дядько",
+		"example": "Brat mojej mamy to mój *wujek*."
+	},
+	{
+		"id": "w144-7",
+		"theory": 144,
+		"group": "vocabulary-by-theme",
+		"word": "kuzyn, kuzyni",
+		"translation": "двоюрідний брат",
+		"example": "Syn mojej cioci to mój *kuzyn*."
+	},
+	{
+		"id": "w144-8",
+		"theory": 144,
+		"group": "vocabulary-by-theme",
+		"word": "krewni",
+		"translation": "родичі",
+		"example": "Na święta przyjechali wszyscy nasi *krewni* z daleka."
+	},
+	{
+		"id": "w144-9",
+		"theory": 144,
+		"group": "vocabulary-by-theme",
+		"word": "pracowity, pracowici",
+		"translation": "працьовитий",
+		"example": "Tomek jest bardzo *pracowity*: uczy się i pomaga od rana do wieczora."
+	},
+	{
+		"id": "w144-10",
+		"theory": 144,
+		"group": "vocabulary-by-theme",
+		"word": "leniwy, leniwi",
+		"translation": "лінивий",
+		"example": "On jest tak *leniwy*, że nie chce mu się nawet wstać po pilota."
+	},
+	{
+		"id": "w144-11",
+		"theory": 144,
+		"group": "vocabulary-by-theme",
+		"word": "nieśmiały, nieśmiali",
+		"translation": "сором’язливий",
+		"example": "Ela jest *nieśmiała* i boi się mówić przy obcych."
+	},
+	{
+		"id": "w144-12",
+		"theory": 144,
+		"group": "vocabulary-by-theme",
+		"word": "uparty, uparci",
+		"translation": "впертий",
+		"example": "Mój brat jest *uparty* jak osioł i nigdy nie zmienia zdania."
+	},
+	{
+		"id": "w144-13",
+		"theory": 144,
+		"group": "vocabulary-by-theme",
+		"word": "towarzyski, towarzyscy",
+		"translation": "товариський",
+		"example": "Jurek jest *towarzyski* i szybko poznaje nowych ludzi."
+	},
+	{
+		"id": "w144-14",
+		"theory": 144,
+		"group": "vocabulary-by-theme",
+		"word": "uprzejmy, uprzejmi",
+		"translation": "ввічливий",
+		"example": "Sprzedawca był *uprzejmy*: mówił „proszę” i „dziękuję”."
+	},
+	{
+		"id": "w144-15",
+		"theory": 144,
+		"group": "vocabulary-by-theme",
+		"word": "cierpliwy, cierpliwi",
+		"translation": "терплячий",
+		"example": "Babcia jest *cierpliwa* i spokojnie tłumaczy wszystko kilka razy."
+	},
+	{
+		"id": "w144-16",
+		"theory": 144,
+		"group": "vocabulary-by-theme",
+		"word": "szczupły, szczupli",
+		"translation": "стрункий",
+		"example": "Adam dużo biega, dlatego jest *szczupły*, a nie gruby."
+	},
+	{
+		"id": "w144-17",
+		"theory": 144,
+		"group": "vocabulary-by-theme",
+		"word": "kręcone włosy",
+		"translation": "кучеряве волосся",
+		"example": "Kasia ma *kręcone włosy* i każdy loczek układa się inaczej."
+	},
+	{
+		"id": "w144-18",
+		"theory": 144,
+		"group": "vocabulary-by-theme",
+		"word": "okulary",
+		"translation": "окуляри",
+		"example": "Bez *okularów* dziadek nie może czytać gazety."
+	},
+	{
+		"id": "w144-19",
+		"theory": 144,
+		"group": "vocabulary-by-theme",
+		"word": "piegi",
+		"translation": "веснянки",
+		"example": "Latem na nosie Oli pojawiają się *piegi* od słońca."
+	},
+	{
+		"id": "w144-20",
+		"theory": 144,
+		"group": "vocabulary-by-theme",
+		"word": "obowiązek, obowiązki",
+		"translation": "обов’язок",
+		"example": "Karmienie kota to mój codzienny *obowiązek*."
+	},
+	{
+		"id": "w144-21",
+		"theory": 144,
+		"group": "vocabulary-by-theme",
+		"word": "wynosić śmieci",
+		"translation": "виносити сміття",
+		"example": "Moim zadaniem jest *wynosić śmieci*, kiedy kosz jest pełny."
+	},
+	{
+		"id": "w144-22",
+		"theory": 144,
+		"group": "vocabulary-by-theme",
+		"word": "zmywać naczynia",
+		"translation": "мити посуд",
+		"example": "Po obiedzie moja kolej *zmywać naczynia* w zlewie."
+	},
+	{
+		"id": "w144-23",
+		"theory": 144,
+		"group": "vocabulary-by-theme",
+		"word": "kłótnia, kłótnie",
+		"translation": "сварка",
+		"example": "Między braćmi była głośna *kłótnia* o komputer."
+	},
+	{
+		"id": "w144-24",
+		"theory": 144,
+		"group": "vocabulary-by-theme",
+		"word": "przyjaciel, przyjaciele",
+		"translation": "близький друг",
+		"example": "Piotrek to mój najlepszy *przyjaciel*, ufam mu we wszystkim."
+	},
+	{
+		"id": "w149-1",
+		"theory": 149,
+		"group": "vocabulary-by-theme",
+		"word": "piekarnia, piekarnie",
+		"translation": "пекарня",
+		"example": "Świeży chleb i bułki kupuję w *piekarni*."
+	},
+	{
+		"id": "w149-2",
+		"theory": 149,
+		"group": "vocabulary-by-theme",
+		"word": "cukiernia, cukiernie",
+		"translation": "кондитерська",
+		"example": "Tort urodzinowy zamówiliśmy w *cukierni*."
+	},
+	{
+		"id": "w149-3",
+		"theory": 149,
+		"group": "vocabulary-by-theme",
+		"word": "warzywa",
+		"translation": "овочі",
+		"example": "Marchew, cebula i ogórki to *warzywa*."
+	},
+	{
+		"id": "w149-4",
+		"theory": 149,
+		"group": "vocabulary-by-theme",
+		"word": "owoce",
+		"translation": "фрукти",
+		"example": "Jabłka, gruszki i śliwki to *owoce*."
+	},
+	{
+		"id": "w149-5",
+		"theory": 149,
+		"group": "vocabulary-by-theme",
+		"word": "pieczywo",
+		"translation": "хлібні вироби",
+		"example": "Chleb, bułki i rogale to *pieczywo*."
+	},
+	{
+		"id": "w149-6",
+		"theory": 149,
+		"group": "vocabulary-by-theme",
+		"word": "nabiał",
+		"translation": "молочні продукти",
+		"example": "Mleko, ser i jogurt to *nabiał*."
+	},
+	{
+		"id": "w149-7",
+		"theory": 149,
+		"group": "vocabulary-by-theme",
+		"word": "słoik, słoiki",
+		"translation": "скляна банка",
+		"example": "Babcia zamknęła dżem w *słoiku*."
+	},
+	{
+		"id": "w149-8",
+		"theory": 149,
+		"group": "vocabulary-by-theme",
+		"word": "butelka, butelki",
+		"translation": "пляшка",
+		"example": "Woda jest w szklanej *butelce* z korkiem."
+	},
+	{
+		"id": "w149-9",
+		"theory": 149,
+		"group": "vocabulary-by-theme",
+		"word": "kilogram, kilogramy",
+		"translation": "кілограм",
+		"example": "Jeden *kilogram* to tysiąc gramów."
+	},
+	{
+		"id": "w149-10",
+		"theory": 149,
+		"group": "vocabulary-by-theme",
+		"word": "cena, ceny",
+		"translation": "ціна",
+		"example": "Na etykiecie jest napisana *cena*: cztery złote."
+	},
+	{
+		"id": "w149-11",
+		"theory": 149,
+		"group": "vocabulary-by-theme",
+		"word": "promocja, promocje",
+		"translation": "акція (знижка)",
+		"example": "Dziś jest *promocja*: dwa jogurty w cenie jednego."
+	},
+	{
+		"id": "w149-12",
+		"theory": 149,
+		"group": "vocabulary-by-theme",
+		"word": "tani, tanie",
+		"translation": "дешевий",
+		"example": "Ten zeszyt jest *tani*, kosztuje tylko złotówkę."
+	},
+	{
+		"id": "w149-13",
+		"theory": 149,
+		"group": "vocabulary-by-theme",
+		"word": "drogi, drogie",
+		"translation": "дорогий",
+		"example": "Ten rower jest *drogi*, nie stać mnie na niego."
+	},
+	{
+		"id": "w149-14",
+		"theory": 149,
+		"group": "vocabulary-by-theme",
+		"word": "złoty, złote",
+		"translation": "злотий",
+		"example": "W Polsce płacimy *złotymi*, a nie hrywnami."
+	},
+	{
+		"id": "w149-15",
+		"theory": 149,
+		"group": "vocabulary-by-theme",
+		"word": "gotówka",
+		"translation": "готівка",
+		"example": "Nie mam karty, płacę *gotówką*, czyli monetami i banknotami."
+	},
+	{
+		"id": "w149-16",
+		"theory": 149,
+		"group": "vocabulary-by-theme",
+		"word": "reszta",
+		"translation": "решта",
+		"example": "Dałem dziesięć złotych, a kosztuje osiem, więc dostaję dwa złote *reszty*."
+	},
+	{
+		"id": "w149-17",
+		"theory": 149,
+		"group": "vocabulary-by-theme",
+		"word": "paragon, paragony",
+		"translation": "чек",
+		"example": "Po zapłaceniu kasjerka drukuje *paragon*."
+	},
+	{
+		"id": "w149-18",
+		"theory": 149,
+		"group": "vocabulary-by-theme",
+		"word": "kasa, kasy",
+		"translation": "каса",
+		"example": "Za zakupy płacimy przy *kasie*."
+	},
+	{
+		"id": "w149-19",
+		"theory": 149,
+		"group": "vocabulary-by-theme",
+		"word": "kupować",
+		"translation": "купувати",
+		"example": "Lubię *kupować* świeże warzywa na targu."
+	},
+	{
+		"id": "w149-20",
+		"theory": 149,
+		"group": "vocabulary-by-theme",
+		"word": "sprzedawca, sprzedawcy",
+		"translation": "продавець",
+		"example": "W sklepie *sprzedawca* podaje klientom towar."
+	},
+	{
+		"id": "w149-21",
+		"theory": 149,
+		"group": "vocabulary-by-theme",
+		"word": "rachunek, rachunki",
+		"translation": "рахунок",
+		"example": "Po kolacji w restauracji prosimy o *rachunek*."
+	},
+	{
+		"id": "w149-22",
+		"theory": 149,
+		"group": "vocabulary-by-theme",
+		"word": "napiwek, napiwki",
+		"translation": "чайові",
+		"example": "Kelner był miły, więc zostawiliśmy mu *napiwek*."
+	},
+	{
+		"id": "w149-23",
+		"theory": 149,
+		"group": "vocabulary-by-theme",
+		"word": "zamówić",
+		"translation": "замовити",
+		"example": "Chcę *zamówić* u kelnera zupę i kompot."
+	},
+	{
+		"id": "w149-24",
+		"theory": 149,
+		"group": "vocabulary-by-theme",
+		"word": "na wynos",
+		"translation": "із собою (про їжу)",
+		"example": "Nie jemy tu, poproszę kawę *na wynos*."
+	},
+	{
+		"id": "w153-1",
+		"theory": 153,
+		"group": "vocabulary-by-theme",
+		"word": "głowa, głowy",
+		"translation": "голова",
+		"example": "Czapkę nosi się na *głowie*."
+	},
+	{
+		"id": "w153-2",
+		"theory": 153,
+		"group": "vocabulary-by-theme",
+		"word": "gardło, gardła",
+		"translation": "горло",
+		"example": "Nie mogę mówić, bo boli mnie *gardło*."
+	},
+	{
+		"id": "w153-3",
+		"theory": 153,
+		"group": "vocabulary-by-theme",
+		"word": "brzuch, brzuchy",
+		"translation": "живіт",
+		"example": "Zjadłem za dużo i teraz boli mnie *brzuch*."
+	},
+	{
+		"id": "w153-4",
+		"theory": 153,
+		"group": "vocabulary-by-theme",
+		"word": "ząb, zęby",
+		"translation": "зуб",
+		"example": "Dentysta wyleczył mi chory *ząb*."
+	},
+	{
+		"id": "w153-5",
+		"theory": 153,
+		"group": "vocabulary-by-theme",
+		"word": "kolano, kolana",
+		"translation": "коліно",
+		"example": "Noga zgina się w *kolanie*."
+	},
+	{
+		"id": "w153-6",
+		"theory": 153,
+		"group": "vocabulary-by-theme",
+		"word": "plecy",
+		"translation": "спина",
+		"example": "Ciężki plecak nosi się na *plecach*."
+	},
+	{
+		"id": "w153-7",
+		"theory": 153,
+		"group": "vocabulary-by-theme",
+		"word": "kaszel",
+		"translation": "кашель",
+		"example": "Przez cały czas słychać jego *kaszel*: „khe, khe”."
+	},
+	{
+		"id": "w153-8",
+		"theory": 153,
+		"group": "vocabulary-by-theme",
+		"word": "katar",
+		"translation": "нежить",
+		"example": "Mam *katar* i ciągle potrzebuję chusteczek do nosa."
+	},
+	{
+		"id": "w153-9",
+		"theory": 153,
+		"group": "vocabulary-by-theme",
+		"word": "gorączka",
+		"translation": "жар (температура)",
+		"example": "Termometr pokazuje trzydzieści dziewięć stopni, to wysoka *gorączka*."
+	},
+	{
+		"id": "w153-10",
+		"theory": 153,
+		"group": "vocabulary-by-theme",
+		"word": "przeziębienie, przeziębienia",
+		"translation": "застуда",
+		"example": "Kiedy marznę na deszczu, zaraz łapię *przeziębienie*."
+	},
+	{
+		"id": "w153-11",
+		"theory": 153,
+		"group": "vocabulary-by-theme",
+		"word": "przychodnia, przychodnie",
+		"translation": "поліклініка",
+		"example": "Do lekarza rodzinnego chodzimy do *przychodni*."
+	},
+	{
+		"id": "w153-12",
+		"theory": 153,
+		"group": "vocabulary-by-theme",
+		"word": "apteka, apteki",
+		"translation": "аптека",
+		"example": "Lekarstwa kupujemy w *aptece*."
+	},
+	{
+		"id": "w153-13",
+		"theory": 153,
+		"group": "vocabulary-by-theme",
+		"word": "recepta, recepty",
+		"translation": "рецепт на ліки",
+		"example": "Lekarz wypisał *receptę*, z którą idę po lek."
+	},
+	{
+		"id": "w153-14",
+		"theory": 153,
+		"group": "vocabulary-by-theme",
+		"word": "badać",
+		"translation": "оглядати (пацієнта)",
+		"example": "Lekarz zaczyna *badać* chorego i słucha jego płuc."
+	},
+	{
+		"id": "w153-15",
+		"theory": 153,
+		"group": "vocabulary-by-theme",
+		"word": "dentysta, dentyści",
+		"translation": "стоматолог",
+		"example": "Kiedy boli mnie ząb, idę do *dentysty*."
+	},
+	{
+		"id": "w153-16",
+		"theory": 153,
+		"group": "vocabulary-by-theme",
+		"word": "wysypiać się",
+		"translation": "висипатися",
+		"example": "Trzeba chodzić wcześnie spać, żeby *wysypiać się* przed szkołą."
+	},
+	{
+		"id": "w153-17",
+		"theory": 153,
+		"group": "vocabulary-by-theme",
+		"word": "ćwiczyć",
+		"translation": "тренуватися",
+		"example": "Żeby mieć silne mięśnie, trzeba regularnie *ćwiczyć*."
+	},
+	{
+		"id": "w153-18",
+		"theory": 153,
+		"group": "vocabulary-by-theme",
+		"word": "drużyna, drużyny",
+		"translation": "команда",
+		"example": "W piłce nożnej każda *drużyna* ma jedenastu graczy."
+	},
+	{
+		"id": "w153-19",
+		"theory": 153,
+		"group": "vocabulary-by-theme",
+		"word": "trener, trenerzy",
+		"translation": "тренер",
+		"example": "Naszą drużynę przygotowuje nowy *trener*."
+	},
+	{
+		"id": "w153-20",
+		"theory": 153,
+		"group": "vocabulary-by-theme",
+		"word": "zawody",
+		"translation": "змагання",
+		"example": "W niedzielę biorę udział w *zawodach* pływackich."
+	},
+	{
+		"id": "w153-21",
+		"theory": 153,
+		"group": "vocabulary-by-theme",
+		"word": "wygrać",
+		"translation": "перемогти",
+		"example": "Chcemy strzelić więcej bramek i *wygrać* mecz."
+	},
+	{
+		"id": "w153-22",
+		"theory": 153,
+		"group": "vocabulary-by-theme",
+		"word": "przegrać",
+		"translation": "програти",
+		"example": "Nie chcę *przegrać* tego meczu, więc trenuję codziennie."
+	},
+	{
+		"id": "w153-23",
+		"theory": 153,
+		"group": "vocabulary-by-theme",
+		"word": "pływać",
+		"translation": "плавати",
+		"example": "W basenie uczymy się *pływać*."
+	},
+	{
+		"id": "w153-24",
+		"theory": 153,
+		"group": "vocabulary-by-theme",
+		"word": "siatkówka",
+		"translation": "волейбол",
+		"example": "W *siatkówkę* gramy piłką przez siatkę."
+	},
+	{
+		"id": "w158-1",
+		"theory": 158,
+		"group": "vocabulary-by-theme",
+		"word": "przedmiot, przedmioty",
+		"translation": "шкільний предмет",
+		"example": "Matematyka to mój ulubiony *przedmiot* w szkole."
+	},
+	{
+		"id": "w158-2",
+		"theory": 158,
+		"group": "vocabulary-by-theme",
+		"word": "przerwa, przerwy",
+		"translation": "перерва",
+		"example": "Po lekcji jest *przerwa*, żeby odpocząć."
+	},
+	{
+		"id": "w158-3",
+		"theory": 158,
+		"group": "vocabulary-by-theme",
+		"word": "dzwonek, dzwonki",
+		"translation": "дзвінок",
+		"example": "*Dzwonek* dzwoni i lekcja się zaczyna."
+	},
+	{
+		"id": "w158-4",
+		"theory": 158,
+		"group": "vocabulary-by-theme",
+		"word": "plan lekcji",
+		"translation": "розклад уроків",
+		"example": "W *planie lekcji* widać, że w piątek mamy pięć godzin."
+	},
+	{
+		"id": "w158-5",
+		"theory": 158,
+		"group": "vocabulary-by-theme",
+		"word": "praca domowa",
+		"translation": "домашнє завдання",
+		"example": "Po szkole odrabiam *pracę domową* przy biurku."
+	},
+	{
+		"id": "w158-6",
+		"theory": 158,
+		"group": "vocabulary-by-theme",
+		"word": "sprawdzian, sprawdziany",
+		"translation": "контрольна робота",
+		"example": "Jutro piszemy *sprawdzian* z całego działu."
+	},
+	{
+		"id": "w158-7",
+		"theory": 158,
+		"group": "vocabulary-by-theme",
+		"word": "ocena, oceny",
+		"translation": "оцінка",
+		"example": "Za dobrą odpowiedź nauczyciel wystawia wysoką *ocenę*."
+	},
+	{
+		"id": "w158-8",
+		"theory": 158,
+		"group": "vocabulary-by-theme",
+		"word": "świadectwo, świadectwa",
+		"translation": "табель",
+		"example": "Na koniec roku szkolnego uczeń dostaje *świadectwo* z ocenami."
+	},
+	{
+		"id": "w158-9",
+		"theory": 158,
+		"group": "vocabulary-by-theme",
+		"word": "wakacje",
+		"translation": "літні канікули",
+		"example": "W lipcu i sierpniu trwają *wakacje*."
+	},
+	{
+		"id": "w158-10",
+		"theory": 158,
+		"group": "vocabulary-by-theme",
+		"word": "ferie",
+		"translation": "зимові канікули",
+		"example": "W zimie mamy dwa tygodnie *ferii* na narty."
+	},
+	{
+		"id": "w158-11",
+		"theory": 158,
+		"group": "vocabulary-by-theme",
+		"word": "nauczyciel, nauczyciele",
+		"translation": "учитель",
+		"example": "Lekcję prowadzi *nauczyciel*."
+	},
+	{
+		"id": "w158-12",
+		"theory": 158,
+		"group": "vocabulary-by-theme",
+		"word": "uczeń, uczniowie",
+		"translation": "учень",
+		"example": "Każdy *uczeń* w naszej klasie ma swoją ławkę."
+	},
+	{
+		"id": "w158-13",
+		"theory": 158,
+		"group": "vocabulary-by-theme",
+		"word": "szkoła podstawowa",
+		"translation": "школа (перші вісім класів)",
+		"example": "Mój brat ma siedem lat i właśnie zaczęła się dla niego *szkoła podstawowa*."
+	},
+	{
+		"id": "w158-14",
+		"theory": 158,
+		"group": "vocabulary-by-theme",
+		"word": "uczelnia, uczelnie",
+		"translation": "виш",
+		"example": "Po liceum idzie się na studia na wybraną *uczelnię*."
+	},
+	{
+		"id": "w158-15",
+		"theory": 158,
+		"group": "vocabulary-by-theme",
+		"word": "studiować",
+		"translation": "навчатися у виші",
+		"example": "Po liceum chcę *studiować* medycynę na uniwersytecie."
+	},
+	{
+		"id": "w158-16",
+		"theory": 158,
+		"group": "vocabulary-by-theme",
+		"word": "zawód, zawody",
+		"translation": "професія",
+		"example": "Lekarz to trudny, ale potrzebny *zawód*."
+	},
+	{
+		"id": "w158-17",
+		"theory": 158,
+		"group": "vocabulary-by-theme",
+		"word": "pielęgniarka, pielęgniarki",
+		"translation": "медсестра",
+		"example": "W szpitalu *pielęgniarka* pomaga lekarzowi i robi zastrzyki."
+	},
+	{
+		"id": "w158-18",
+		"theory": 158,
+		"group": "vocabulary-by-theme",
+		"word": "programista, programiści",
+		"translation": "програміст",
+		"example": "*Programista* pisze programy komputerowe."
+	},
+	{
+		"id": "w158-19",
+		"theory": 158,
+		"group": "vocabulary-by-theme",
+		"word": "kucharz, kucharze",
+		"translation": "кухар",
+		"example": "W restauracji obiad gotuje *kucharz*."
+	},
+	{
+		"id": "w158-20",
+		"theory": 158,
+		"group": "vocabulary-by-theme",
+		"word": "kierowca, kierowcy",
+		"translation": "водій",
+		"example": "Autobus prowadzi *kierowca*."
+	},
+	{
+		"id": "w158-21",
+		"theory": 158,
+		"group": "vocabulary-by-theme",
+		"word": "fryzjer, fryzjerzy",
+		"translation": "перукар",
+		"example": "Włosy obcina mi *fryzjer*."
+	},
+	{
+		"id": "w158-22",
+		"theory": 158,
+		"group": "vocabulary-by-theme",
+		"word": "weterynarz, weterynarze",
+		"translation": "ветеринар",
+		"example": "Chorego psa leczy *weterynarz*."
+	},
+	{
+		"id": "w158-23",
+		"theory": 158,
+		"group": "vocabulary-by-theme",
+		"word": "inżynier, inżynierowie",
+		"translation": "інженер",
+		"example": "Projekt nowego mostu przygotował *inżynier*."
+	},
+	{
+		"id": "w158-24",
+		"theory": 158,
+		"group": "vocabulary-by-theme",
+		"word": "informatyka",
+		"translation": "інформатика",
+		"example": "Na *informatyce* uczymy się obsługiwać komputery i programować."
+	},
+	{
+		"id": "w163-1",
+		"theory": 163,
+		"group": "vocabulary-by-theme",
+		"word": "bilet, bilety",
+		"translation": "квиток",
+		"example": "Kupiłam *bilet* na pociąg przez internet."
+	},
+	{
+		"id": "w163-2",
+		"theory": 163,
+		"group": "vocabulary-by-theme",
+		"word": "bilet ulgowy",
+		"translation": "пільговий квиток",
+		"example": "Uczniowie płacą mniej, bo kupują *bilet ulgowy*."
+	},
+	{
+		"id": "w163-3",
+		"theory": 163,
+		"group": "vocabulary-by-theme",
+		"word": "dworzec, dworce",
+		"translation": "вокзал",
+		"example": "Pociągi do Warszawy odjeżdżają z *dworca* głównego."
+	},
+	{
+		"id": "w163-4",
+		"theory": 163,
+		"group": "vocabulary-by-theme",
+		"word": "peron, perony",
+		"translation": "перон",
+		"example": "Czekamy na pociąg na *peronie* drugim."
+	},
+	{
+		"id": "w163-5",
+		"theory": 163,
+		"group": "vocabulary-by-theme",
+		"word": "rozkład jazdy",
+		"translation": "розклад руху",
+		"example": "Godziny odjazdów sprawdzam w *rozkładzie jazdy*."
+	},
+	{
+		"id": "w163-6",
+		"theory": 163,
+		"group": "vocabulary-by-theme",
+		"word": "odjazd, odjazdy",
+		"translation": "відправлення",
+		"example": "Do *odjazdu* zostało pięć minut, konduktor już zamyka drzwi."
+	},
+	{
+		"id": "w163-7",
+		"theory": 163,
+		"group": "vocabulary-by-theme",
+		"word": "przyjazd, przyjazdy",
+		"translation": "прибуття",
+		"example": "Po *przyjeździe* do Lublina zadzwonię do mamy."
+	},
+	{
+		"id": "w163-8",
+		"theory": 163,
+		"group": "vocabulary-by-theme",
+		"word": "opóźnienie, opóźnienia",
+		"translation": "запізнення",
+		"example": "Pociąg ma dwadzieścia minut *opóźnienia*."
+	},
+	{
+		"id": "w163-9",
+		"theory": 163,
+		"group": "vocabulary-by-theme",
+		"word": "przystanek, przystanki",
+		"translation": "зупинка",
+		"example": "Autobus staje na każdym *przystanku*."
+	},
+	{
+		"id": "w163-10",
+		"theory": 163,
+		"group": "vocabulary-by-theme",
+		"word": "wsiadać",
+		"translation": "сідати (в транспорт)",
+		"example": "Drzwi są otwarte, można *wsiadać* do środka."
+	},
+	{
+		"id": "w163-11",
+		"theory": 163,
+		"group": "vocabulary-by-theme",
+		"word": "wysiadać",
+		"translation": "виходити з транспорту",
+		"example": "To nasza stacja, czas *wysiadać* z wagonu."
+	},
+	{
+		"id": "w163-12",
+		"theory": 163,
+		"group": "vocabulary-by-theme",
+		"word": "przesiadać się",
+		"translation": "робити пересадку",
+		"example": "W Krakowie musimy *przesiadać się* na inny pociąg."
+	},
+	{
+		"id": "w163-13",
+		"theory": 163,
+		"group": "vocabulary-by-theme",
+		"word": "kasa biletowa",
+		"translation": "квиткова каса",
+		"example": "Na dworcu jest *kasa biletowa*, w której kupujemy bilety."
+	},
+	{
+		"id": "w163-14",
+		"theory": 163,
+		"group": "vocabulary-by-theme",
+		"word": "skrzyżowanie, skrzyżowania",
+		"translation": "перехрестя",
+		"example": "Na *skrzyżowaniu* przecinają się dwie ulice."
+	},
+	{
+		"id": "w163-15",
+		"theory": 163,
+		"group": "vocabulary-by-theme",
+		"word": "światła",
+		"translation": "світлофор",
+		"example": "Stoimy, bo na *światłach* jest czerwone."
+	},
+	{
+		"id": "w163-16",
+		"theory": 163,
+		"group": "vocabulary-by-theme",
+		"word": "prosto",
+		"translation": "прямо",
+		"example": "Nie skręcaj, idź ciągle *prosto*."
+	},
+	{
+		"id": "w163-17",
+		"theory": 163,
+		"group": "vocabulary-by-theme",
+		"word": "skręcić",
+		"translation": "повернути (на дорозі)",
+		"example": "Przy kościele trzeba *skręcić* w prawo."
+	},
+	{
+		"id": "w163-18",
+		"theory": 163,
+		"group": "vocabulary-by-theme",
+		"word": "pieszo",
+		"translation": "пішки",
+		"example": "To blisko, pójdziemy *pieszo*, bez autobusu."
+	},
+	{
+		"id": "w163-19",
+		"theory": 163,
+		"group": "vocabulary-by-theme",
+		"word": "rynek, rynki",
+		"translation": "головна площа міста",
+		"example": "W środku starego miasta jest *rynek* z ratuszem."
+	},
+	{
+		"id": "w163-20",
+		"theory": 163,
+		"group": "vocabulary-by-theme",
+		"word": "nocleg, noclegi",
+		"translation": "ночівля",
+		"example": "Po długiej drodze szukamy *noclegu* w hotelu."
+	},
+	{
+		"id": "w163-21",
+		"theory": 163,
+		"group": "vocabulary-by-theme",
+		"word": "zarezerwować",
+		"translation": "забронювати",
+		"example": "Chcę wcześniej *zarezerwować* pokój, żeby na nas czekał."
+	},
+	{
+		"id": "w163-22",
+		"theory": 163,
+		"group": "vocabulary-by-theme",
+		"word": "klucz, klucze",
+		"translation": "ключ",
+		"example": "Na recepcji dostajemy *klucz* do pokoju."
+	},
+	{
+		"id": "w163-23",
+		"theory": 163,
+		"group": "vocabulary-by-theme",
+		"word": "walizka, walizki",
+		"translation": "валіза",
+		"example": "Spakowałem ubrania do dużej *walizki*."
+	},
+	{
+		"id": "w163-24",
+		"theory": 163,
+		"group": "vocabulary-by-theme",
+		"word": "pokój dwuosobowy",
+		"translation": "двомісний номер",
+		"example": "Jesteśmy we dwoje, więc prosimy o *pokój dwuosobowy*."
+	}
+]

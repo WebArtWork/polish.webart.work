@@ -1,0 +1,52 @@
+{
+	"n": 5,
+	"slug": "005-spelling-o-or-u-rz-or-z-ch-or-h",
+	"title": {
+		"en": "Spelling: ó or u, rz or ż, ch or h",
+		"ua": "Правопис: ó чи u, rz чи ż, ch чи h"
+	},
+	"short": {
+		"en": "In modern Polish ó and u sound the same, and so do rz and ż, ch and h. The spelling must be learned from rules. Look for an alternation in a related word: «stół» (table) but «stoły», «morze» (sea) but «morski», «mucha» (fly) but «muszka». Ukrainian words also help: where Ukrainian has «р», Polish often has rz, as in «rzeka» and «річка».",
+		"ua": "У сучасній польській ó та u звучать однаково, так само rz і ż, ch і h. Написання треба визначати за правилами. Шукайте чергування в спорідненому слові: «stół» (стіл), але «stoły», «morze» (море), але «morski», «mucha» (муха), але «muszka». Допомагає й українська: там, де в нас «р», поляки часто пишуть rz: «rzeka» і «річка»."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "You cannot hear the difference between «morze» (sea) and «może» (maybe), yet they mean different things. A spelling mistake can change the sense of a message to a friend, and it is noticed at once in dictations. A few rules and a short list of words solve most cases. The same is true for «Bóg» (God) and «buk» (beech tree): they sound alike but are spelled differently.",
+			"rules": "The pairs exist because of the history of the language: the letters once stood for different sounds, and the spelling kept the difference. So we do not spell by ear. We check a related form or word, look at the place of the letter, and compare with Ukrainian. When none of these helps, we remember the word. So it helps to write a related word next to every new one, where the alternation shows the letter.",
+			"method": "ó alternates with o, e or a: «stół, stoły», «szósty, sześć», «skrócić, skracać». We write ó in the endings -ów, -ówka, -ówna: «domów», «pocztówka». We write u at the start of most words («ulica»), in verbs with -uję, -ujesz («rysuję») and in -unek («rysunek»). Words with ó at the start: «ósmy», «ósemka». rz alternates with r: «morze, morski», «lekarz, lekarski». It usually stands after p, b, t, d, k, g, ch, j, w: «przed», «drzewo», «grzyb», «wrzesień». ż alternates with g, dz, h, z, ź, s: «nóżka, noga», «drużyna, druh», «wożę, wozić», «bliżej, blisko». ch alternates with sz: «mucha, muszka», «dach, daszek». h alternates with g, ż, z: «wahać się, waga». We also write h in many borrowed words: «hotel», «historia», «herbata».",
+			"example": "First look for a related form: plural, diminutive or a word of the same family. If o appears, write ó; if r appears, write rz; if sz appears, write ch. Then check the place: after p, b, t, d, k, g, ch, j, w think of rz. Then compare with Ukrainian. Polish ó often matches Ukrainian «і» in a closed syllable («wóz, віз», «sól, сіль»), rz matches «р» («rzeka, річка», «trzy, три»), ż matches «ж» («żaba, жаба»), ch usually matches «х» («chleb, хліб»). If a word has two such places, check each one separately: «rzeżucha» (garden cress) has rz, then ż and ch.",
+			"mistakes": "Task: choose the right spelling: «lekarz» or «lekaż», «stołówka» or «stołuwka». Solution: the related word «lekarski» has r, so we write «lekarz», and Ukrainian «лікар» confirms it. The word «stołówka» (a canteen) has the ending -ówka, so we write ó. Answer: «lekarz», «stołówka». Try it: ch or h in «da_» (a roof)? (Answer: ch, because it alternates with sz: «daszek».)",
+			"practice": "Some words have ó without an alternation and must be memorized: «córka», «góra», «król», «który», «mówić», «różowy», «źródło», «wiewiórka», «ogórek». After p and k there are words with sz, not rz: «pszenica», «pszczoła», «kształt». Ukrainian comparison is only a hint: «góra» has ó, although Ukrainian has «гора». Do not write «ktury» or «żeka», and do not mix up «morze» (sea) with «może» (maybe).",
+			"related": "The Polish alphabet, digraphs and stress (#2); Noun gender and the plural (#14)"
+		},
+		"ua": {
+			"idea": "На слух «morze» (море) і «może» (можливо) не відрізнити, а значать вони різне. Помилка може змінити зміст повідомлення другові, а в диктанті її помітять одразу. Кілька правил і короткий список слів допомагають у більшості випадків. Так само звучать «Bóg» (Бог) і «buk» (бук), а пишуться по-різному.",
+			"rules": "Ці пари виникли через історію мови: колись букви означали різні звуки, а правопис зберіг різницю. Тому не можна писати на слух. Перевіряємо споріднену форму чи слово, дивимося на місце букви та порівнюємо з українською. Коли ніщо не допомагає, слово треба запам’ятати. Тому корисно щоразу, записуючи нове слово, дописувати поруч споріднене, де букву добре видно через чергування.",
+			"method": "ó чергується з o, e або a: «stół, stoły», «szósty, sześć» (шостий, шість), «skrócić, skracać» (скоротити, скорочувати). Пишемо ó в закінченні та суфіксах -ów, -ówka, -ówna: «domów», «pocztówka». Пишемо u на початку більшості слів («ulica»), у дієслівних формах на -uję, -ujesz («rysuję») та в суфіксі -unek («rysunek»). З ó починаються «ósmy» (восьмий), «ósemka». rz чергується з r: «morze, morski», «lekarz, lekarski». Зазвичай воно стоїть після p, b, t, d, k, g, ch, j, w: «przed», «drzewo», «grzyb», «wrzesień». ż чергується з g, dz, h, z, ź, s: «nóżka, noga», «drużyna, druh», «wożę, wozić», «bliżej, blisko». ch чергується з sz: «mucha, muszka», «dach, daszek». h чергується з g, ż, z: «wahać się, waga». h пишемо й у багатьох запозичених словах: «hotel», «historia», «herbata».",
+			"example": "Спочатку знайдіть споріднену форму: множину, зменшене слово чи слово тієї самої родини. Якщо з’являється o, пишіть ó; якщо r, пишіть rz; якщо sz, пишіть ch. Потім перевірте місце: після p, b, t, d, k, g, ch, j, w подумайте про rz. Далі порівняйте з українською. Польське ó часто відповідає нашому «і» в закритому складі («wóz, віз», «sól, сіль»), rz відповідає «р» («rzeka, річка», «trzy, три»), ż відповідає «ж» («żaba, жаба»), ch зазвичай відповідає «х» («chleb, хліб»). Якщо в слові два таких місця, перевіряйте кожне окремо: у «rzeżucha» (крес-салат) спочатку rz, потім ż і ch.",
+			"mistakes": "Завдання: виберіть правильне написання: «lekarz» чи «lekaż», «stołówka» чи «stołuwka». Розв’язання: споріднене слово «lekarski» має r, тому пишемо «lekarz», і українське «лікар» це підтверджує. У слові «stołówka» (їдальня) є суфікс -ówka, тому пишемо ó. Відповідь: «lekarz», «stołówka». Спробуйте самі: ch чи h у слові «da_» (дах)? (Відповідь: ch, бо є чергування з sz: «daszek».)",
+			"practice": "Деякі слова мають ó без чергування, їх треба запам’ятати: «córka» (донька), «góra», «król», «który», «mówić», «różowy», «źródło», «wiewiórka», «ogórek». Після p і k є слова з sz, а не з rz: «pszenica» (пшениця), «pszczoła» (бджола), «kształt» (форма). Українське порівняння є лише підказкою: «góra» пишеться з ó, хоча в нас «гора». Не пишіть «ktury» чи «żeka» і не плутайте «morze» (море) з «może» (можливо).",
+			"related": "Польський алфавіт, буквосполучення та наголос (#2); Рід іменників і множина (#14)"
+		}
+	}
+}

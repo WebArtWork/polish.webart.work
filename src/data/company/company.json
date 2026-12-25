@@ -1,0 +1,224 @@
+{
+	"_id": "",
+	"logo": "/logo.svg",
+	"name": "Polish",
+	"title": "Polish | Learn it, practise it, prove it",
+	"description": "Polish for Ukrainian school students: 30 lessons on spelling, grammar, words and reading, explained in Ukrainian and English, with practice.",
+	"siteUrl": "https://polish.webart.work",
+	"image": "https://polish.webart.work/logo.svg",
+	"defaultSeo": {
+		"title": "Polish | Learn it, practise it, prove it",
+		"description": "Polish for Ukrainian school students: 30 lessons on spelling, grammar, words and reading, explained in Ukrainian and English, with practice.",
+		"image": "/seo/cover.jpg"
+	},
+	"pageSeo": {
+		"/": {
+			"title": "Polish | Learn it, practise it, prove it",
+			"description": "Polish for Ukrainian school students: 30 lessons on spelling, grammar, words and reading, explained in Ukrainian and English, with practice.",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory": {
+			"title": "Polish theories",
+			"description": "Explore all 30 Polish theories across 15 topics, short and detailed.",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/print/short": {
+			"title": "Print short Polish theories",
+			"robots": "noindex, nofollow"
+		},
+		"/theory/print/full": {
+			"title": "Print full Polish theories",
+			"robots": "noindex, nofollow"
+		},
+		"/practice": {
+			"title": "Polish practice",
+			"description": "Polish questions on every lesson, checked instantly, with a rating that follows your progress.",
+			"image": "/seo/cover.jpg"
+		},
+		"/climb": {
+			"title": "Polish climb",
+			"description": "Polish questions matched to your rank: answer one and you climb, miss one and you drop.",
+			"image": "/seo/cover.jpg"
+		},
+		"/world": {
+			"title": "Polish World",
+			"description": "Walk through a hall with a room for every topic: read the theories and answer questions at the tables.",
+			"image": "/seo/cover.jpg"
+		},
+		"/privacy": {
+			"title": "Privacy policy",
+			"description": "How Polish handles account information and study progress.",
+			"image": "/seo/cover.jpg"
+		},
+		"/support": {
+			"title": "Support",
+			"description": "Contact the Polish learning platform team.",
+			"image": "/seo/cover.jpg"
+		},
+		"/licenses": {
+			"title": "Licenses and credits",
+			"description": "Software licenses and credits for Polish.",
+			"image": "/seo/cover.jpg"
+		},
+		"/sign-in": {
+			"title": "Sign in",
+			"robots": "noindex, nofollow",
+			"image": "/seo/cover.jpg"
+		},
+		"/profile": {
+			"title": "Your Polish profile",
+			"robots": "noindex, nofollow",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/002-the-polish-alphabet-digraphs-and-stress": {
+			"title": "The Polish alphabet, digraphs and stress",
+			"description": "Polish is written with the Latin alphabet of 32 letters. Some letters carry marks (ą, ć, ę, ł, ń, ó, ś, ź, ż), and some sounds are written with two letters: ch, cz, dz, dź, dż, rz,",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/005-spelling-o-or-u-rz-or-z-ch-or-h": {
+			"title": "Spelling: ó or u, rz or ż, ch or h",
+			"description": "In modern Polish ó and u sound the same, and so do rz and ż, ch and h. The spelling must be learned from rules. Look for an alternation in a related word: «stół» (table) but «stoły",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/014-noun-gender-and-the-plural": {
+			"title": "Noun gender and the plural",
+			"description": "Every Polish noun has a gender: masculine (ten dom), feminine (ta szkoła) or neuter (to okno). The ending often shows it, but Polish gender sometimes differs from Ukrainian: «ten p",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/017-the-masculine-personal-form-ci-dobrzy-uczniowie": {
+			"title": "The masculine personal form: ci dobrzy uczniowie",
+			"description": "In the plural Polish separates men and groups with at least one man from everything else. For them we use the masculine personal form: «ci dobrzy uczniowie byli» (these good pupils",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/020-the-genitive-dopelniacz": {
+			"title": "The genitive (dopełniacz)",
+			"description": "The genitive (dopełniacz) answers kogo? czego? (of whom? of what?). We use it after a negation («nie mam czasu», I have no time), after words of quantity («dużo wody», a lot of wat",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/023-the-accusative-biernik": {
+			"title": "The accusative (biernik)",
+			"description": "The accusative (biernik) names the object of an action and answers kogo? co? Feminine nouns in -a take -ę: mam książkę. Their adjectives take -ą: nową książkę. A masculine noun for",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/026-the-instrumental-narzednik": {
+			"title": "The instrumental (narzędnik)",
+			"description": "The instrumental (narzędnik) answers kim? czym? Masculine and neuter nouns take -em or -iem: bratem, pociągiem. Feminine nouns take -ą: koleżanką. The plural usually ends in -ami: ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/029-the-locative-miejscownik": {
+			"title": "The locative (miejscownik)",
+			"description": "The locative (miejscownik) answers o kim? o czym? and is used only after prepositions: w (in), na (on, at), o (about), po (after, around), przy (by). Many nouns take -e, and the la",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/036-personal-pronouns-full-and-short-forms": {
+			"title": "Personal pronouns: full and short forms",
+			"description": "Some Polish pronouns have two forms. The short ones, mi, ci, cię, go, mu, carry no stress and never begin a sentence: Daj mi długopis. The full ones, mnie, tobie, ciebie, jego, jem",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/040-pan-pani-panstwo-polite-address": {
+			"title": "Pan, Pani, Państwo: polite address",
+			"description": "Polish does not say \"wy\" to one adult. It uses pan (to a man), pani (to a woman) and państwo (to a couple or a mixed group), and the verb is in the third person: Czy pan mówi po po",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/048-adjective-endings": {
+			"title": "Adjective endings",
+			"description": "A Polish adjective takes the gender, number and case of its noun: dobry kolega, dobra koleżanka, dobre dziecko, dobre książki. The pronouns ten, ta, to change in a very similar way",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/060-numerals-with-nouns-dwa-trzy-piec-dwaj-dwoch": {
+			"title": "Numerals with nouns: dwa, trzy, pięć, dwaj, dwóch",
+			"description": "In Polish the numeral decides the form of the noun and the verb. After 2, 3 and 4 the noun is in the nominative plural and the verb is plural: dwa koty śpią. After 5 and more the n",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/072-where-where-to-where-from-w-na-do-z-od-u": {
+			"title": "Where, where to, where from: w, na, do, z, od, u",
+			"description": "Three questions, three sets of prepositions. Gdzie (where): w or na with the locative, u with the genitive for a person: w szkole, na poczcie, u babci. Dokąd (where to): do with th",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/080-the-present-four-conjugations": {
+			"title": "The present: four conjugations",
+			"description": "Polish verbs in the present are usually grouped by the endings of the first and second person. There are four patterns: -ę, -esz (piszę, piszesz); -ę, -isz or -ysz (mówię, mówisz);",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/085-perfective-and-imperfective-verbs": {
+			"title": "Perfective and imperfective verbs",
+			"description": "Almost every Polish verb has an aspect. An imperfective verb shows an action in progress or repeated: czytać, robić. A perfective verb shows one finished action with a result: prze",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/096-the-past-bylem-bylam-bylismy-bylysmy": {
+			"title": "The past: byłem, byłam, byliśmy, byłyśmy",
+			"description": "The Polish past shows both gender and person. A boy says «byłem» (I was), a girl says «byłam». The ending follows the letter ł: byłeś, byłaś, był, była, było. In the plural there a",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/101-the-future-simple-and-compound": {
+			"title": "The future: simple and compound",
+			"description": "Polish has two futures. The simple future comes from a perfective verb and shows one finished result: «zrobię» (I will have it done). The compound future is będę plus an imperfecti",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/108-the-imperative-zrob-zrobmy-niech": {
+			"title": "The imperative: zrób, zróbmy, niech",
+			"description": "The imperative gives orders, advice and invitations. For «ty» it is often the present stem without an ending: «zrób» (do), «czytaj» (read), «idź» (go). For «my» add -my: «zróbmy» (",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/111-the-conditional-and-sentences-with-gdyby": {
+			"title": "The conditional and sentences with gdyby",
+			"description": "The conditional says what would happen. It is the past form in ł plus by plus a personal ending: «zrobiłbym» (I would do, a boy), «zrobiłabym» (a girl). The particle by can move: «",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/118-impersonal-sentences-zrobiono-mowi-sie-mozna-trzeba": {
+			"title": "Impersonal sentences: zrobiono, mówi się, można, trzeba",
+			"description": "An impersonal sentence does not name who acts. Forms in -no and -to tell about the past: «zrobiono» (it was done), «zamknięto» (it was closed). The verb with się says what people d",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/130-complex-sentences-ze-zeby-ktory-chociaz": {
+			"title": "Complex sentences: że, żeby, który, chociaż",
+			"description": "A complex sentence has a main clause and a clause that depends on it. Że says what someone knows, thinks or says: Wiem, że masz rację (I know that you are right). Żeby shows a purp",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/144-people-character-family-relationships": {
+			"title": "People: character, family, relationships",
+			"description": "This topic helps you talk about your family, describe how a person looks and what they are like, and say who does what at home. Mam dwóch braci i jedną siostrę (I have two brothers",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/149-food-shopping-and-money": {
+			"title": "Food, shopping and money",
+			"description": "This topic helps you buy food, ask the price, pay and order in a café. Ile to kosztuje? (how much is it?). Poproszę kilogram jabłek i bochenek chleba (a kilo of apples and a loaf o",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/153-health-and-sport": {
+			"title": "Health and sport",
+			"description": "This topic helps you name parts of the body, tell a doctor what is wrong and talk about healthy habits and sport. Boli mnie gardło (my throat hurts). Mam gorączkę i katar (I have a",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/158-school-study-and-work": {
+			"title": "School, study and work",
+			"description": "This topic helps you talk about lessons, grades, the Polish school system and jobs. Mój ulubiony przedmiot to biologia (my favorite subject is biology). Dostałam piątkę ze sprawdzi",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/163-travel-and-the-city": {
+			"title": "Travel and the city",
+			"description": "This topic helps you buy a ticket, find the right platform, ride a tram, ask the way and check in at a hotel. Poproszę bilet do Krakowa (a ticket to Krakow, please). Z którego pero",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/193-false-friends-words-that-mislead": {
+			"title": "False friends: words that mislead",
+			"description": "False friends are words that look or sound alike in two languages but mean different things. Polish and Ukrainian have many common words, so the learner easily trusts a familiar so",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/204-the-main-idea-of-a-text-and-its-heading": {
+			"title": "The main idea of a text and its heading",
+			"description": "The main idea is what the whole text says about its topic. A good heading (nagłówek) expresses this idea, not one detail. Read the text to the end and ask: what does the author wan",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/207-notices-timetables-and-questions-about-a-text": {
+			"title": "Notices, timetables and questions about a text",
+			"description": "In a notice (ogłoszenie) or a timetable (rozkład jazdy) you do not need every word. First find out what you are looking for: a day, an hour, a price, an age or a place. Then look o",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/217-gapped-texts-case-aspect-and-links": {
+			"title": "Gapped texts: case, aspect and links",
+			"description": "In a gapped text the words around the gap tell you which form is needed. A verb or a preposition asks for a case: Słucham muzyki (I listen to music). Words such as codziennie (ever",
+			"image": "/seo/cover.jpg"
+		}
+	}
+}

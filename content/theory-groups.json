@@ -1,0 +1,107 @@
+[
+	{
+		"id": "sounds-letters-and-spelling",
+		"label": "Sounds, letters and spelling",
+		"labelUa": "Звуки, букви та правопис",
+		"from": 1,
+		"to": 12
+	},
+	{
+		"id": "nouns-and-cases",
+		"label": "Nouns and cases",
+		"labelUa": "Іменник і відмінки",
+		"from": 13,
+		"to": 34
+	},
+	{
+		"id": "pronouns-and-polite-forms",
+		"label": "Pronouns and polite forms",
+		"labelUa": "Займенники та ввічливі форми",
+		"from": 35,
+		"to": 46
+	},
+	{
+		"id": "adjectives-and-adverbs",
+		"label": "Adjectives and adverbs",
+		"labelUa": "Прикметник і прислівник",
+		"from": 47,
+		"to": 58
+	},
+	{
+		"id": "numerals-dates-and-time",
+		"label": "Numerals, dates and time",
+		"labelUa": "Числівник, дати й час",
+		"from": 59,
+		"to": 70
+	},
+	{
+		"id": "prepositions",
+		"label": "Prepositions",
+		"labelUa": "Прийменник",
+		"from": 71,
+		"to": 78
+	},
+	{
+		"id": "the-present-and-aspect",
+		"label": "The present and aspect",
+		"labelUa": "Теперішній час і вид дієслова",
+		"from": 79,
+		"to": 94
+	},
+	{
+		"id": "the-past-and-the-future",
+		"label": "The past and the future",
+		"labelUa": "Минулий і майбутній час",
+		"from": 95,
+		"to": 106
+	},
+	{
+		"id": "the-imperative-the-conditional-and-modal-verbs",
+		"label": "The imperative, the conditional and modal verbs",
+		"labelUa": "Наказовий та умовний спосіб, модальні дієслова",
+		"from": 107,
+		"to": 116
+	},
+	{
+		"id": "impersonal-forms-passive-and-participles",
+		"label": "Impersonal forms, passive and participles",
+		"labelUa": "Безособові форми, пасивний стан і дієприкметники",
+		"from": 117,
+		"to": 128
+	},
+	{
+		"id": "complex-sentences-and-linking-words",
+		"label": "Complex sentences and linking words",
+		"labelUa": "Складні речення та слова-зв’язки",
+		"from": 129,
+		"to": 142
+	},
+	{
+		"id": "vocabulary-by-theme",
+		"label": "Vocabulary by theme",
+		"labelUa": "Лексика за темами",
+		"from": 143,
+		"to": 170
+	},
+	{
+		"id": "false-friends-and-typical-mistakes-of-ukrainian-speakers",
+		"label": "False friends and typical mistakes of Ukrainian speakers",
+		"labelUa": "Міжмовні омоніми та типові помилки українців",
+		"from": 191,
+		"to": 202
+	},
+	{
+		"id": "reading-strategies-and-text-types",
+		"label": "Reading strategies and text types",
+		"labelUa": "Стратегії читання та типи текстів",
+		"from": 203,
+		"to": 214
+	},
+	{
+		"id": "tasks-with-gaps",
+		"label": "Tasks with gaps",
+		"labelUa": "Завдання з пропусками",
+		"from": 215,
+		"to": 222
+	}
+]

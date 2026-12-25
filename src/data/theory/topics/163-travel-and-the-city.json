@@ -1,0 +1,52 @@
+{
+	"n": 163,
+	"slug": "163-travel-and-the-city",
+	"title": {
+		"en": "Travel and the city",
+		"ua": "Подорожі та місто"
+	},
+	"short": {
+		"en": "This topic helps you buy a ticket, find the right platform, ride a tram, ask the way and check in at a hotel. Poproszę bilet do Krakowa (a ticket to Krakow, please). Z którego peronu odjeżdża pociąg? (which platform does the train leave from?). Przepraszam, jak dojść do dworca? (excuse me, how do I get to the station?). Proszę iść prosto, a potem skręcić w lewo (go straight on, then turn left). Jedziemy pociągiem (we are going by train).",
+		"ua": "Ця тема допомагає купити квиток, знайти перон, їхати трамваєм, запитати дорогу й оселитися в готелі. «Poproszę bilet do Krakowa» (квиток до Кракова, будь ласка). «Z którego peronu odjeżdża pociąg?» (з якого перону відправляється поїзд?). «Przepraszam, jak dojść do dworca?» (перепрошую, як дійти до вокзалу?). «Proszę iść prosto, a potem skręcić w lewo» (ідіть прямо, а потім поверніть ліворуч). «Jedziemy pociągiem» (ми їдемо поїздом)."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "On a trip from Ukraine to Poland you use these words at stations, on buses and in the street. A missed word such as odjazd or opóźnienie can cost you the train. The questions are short, so you can learn them by heart and use them at once.",
+			"rules": "A journey has steps: buy a ticket, get to the station, get on, change, get off and find your place. Movement verbs come in pairs: wsiadać and wsiąść (get on), wysiadać and wysiąść (get off), przesiadać się and przesiąść się (change). Wsiadać takes do with the genitive, wysiadać takes z with the genitive. The vehicle you travel in stands in the instrumental: jechać autobusem. Going on foot uses iść, and going by any transport uses jechać: idę do szkoły, jadę do Lwowa. By plane you fly: lecieć samolotem.",
+			"method": "Tickets: bilet normalny (full fare), bilet ulgowy (reduced fare), w jedną stronę (one way), tam i z powrotem (return), kasa biletowa (ticket office), automat biletowy, skasować bilet (to validate a ticket). Station and stop: dworzec (station), peron (platform), tor (track), rozkład jazdy (timetable), odjazd (departure), przyjazd (arrival), opóźnienie (delay), przystanek (stop). City: ulica, rynek (main square), skrzyżowanie (crossroads), światła (traffic lights), przejście dla pieszych (pedestrian crossing), prosto (straight on), w lewo, w prawo, obok (next to), pieszo (on foot). Hotel: nocleg (place for the night), zarezerwować (to book), recepcja, pokój jednoosobowy (single room), pokój dwuosobowy (double room), klucz (key), walizka (suitcase), bagaż (luggage).",
+			"example": "Start politely with Przepraszam. For the way ask Jak dojść do on foot and Jak dojechać do by transport. Listen for the order words najpierw (first), potem (then) and na końcu (at the end). At a ticket office say where, what kind of ticket and when: Poproszę bilet ulgowy do Lublina na jutro. On timetables read odjazdy and przyjazdy carefully, because they are two different lists. At the hotel desk say Mam rezerwację na nazwisko Kowalenko (I have a booking under the name Kowalenko) and ask O której jest śniadanie? (what time is breakfast?). Trains are also announced over loudspeakers, so listen for the platform number: Pociąg do Gdańska wjedzie na tor drugi przy peronie pierwszym.",
+			"mistakes": "Task: complete the sentence. Wysiadamy ___ tramwaju na rynku. Solution: getting off uses z with the genitive, and getting on uses do. The verb is wysiadamy, so the missing word is z. Answer: z. Try it: Wsiadamy ___ autobusu. (Answer: do.)",
+			"practice": "Say jadę pociągiem, not idę pociągiem: iść is only on foot. Dworzec is a station, not a palace. Rynek is often the main square of a town. Pokój means both a room and peace. Do not say przystanek for a railway platform: that is peron. Bagaż is usually singular. The genitive of dworzec is dworca, and of peron it is peronu: do dworca, z peronu drugiego.",
+			"related": "Where, where to, where from: w, na, do, z, od, u (#72); Perfective and imperfective verbs (#85); Notices, timetables and questions about a text (#207)"
+		},
+		"ua": {
+			"idea": "Під час поїздки з України до Польщі ці слова знадобляться на вокзалах, в автобусах і на вулиці. Пропустивши слово odjazd (відправлення) чи opóźnienie (запізнення), можна не встигнути на поїзд. Запитання короткі, тому їх можна вивчити напам’ять і відразу вживати.",
+			"rules": "Подорож має етапи: купити квиток, дістатися вокзалу, сісти, пересісти, вийти й знайти своє місце. Дієслова руху утворюють видові пари: wsiadać і wsiąść (сідати), wysiadać і wysiąść (виходити), przesiadać się і przesiąść się (пересідати). Після wsiadać стоїть do з родовим відмінком (dopełniacz), а після wysiadać z із родовим. Транспорт, яким їдуть, ставлять в орудному відмінку (narzędnik): «jechać autobusem». Пішки йдуть з iść, а будь-яким транспортом їдуть з jechać: «idę do szkoły», «jadę do Lwowa». Літаком летять: «lecieć samolotem».",
+			"method": "Квитки: bilet normalny (повний), bilet ulgowy (пільговий), w jedną stronę (в один бік), tam i z powrotem (туди й назад), kasa biletowa (квиткова каса), automat biletowy (автомат для квитків), skasować bilet (прокомпостувати). Вокзал і зупинка: dworzec (вокзал), peron (перон), tor (колія), rozkład jazdy (розклад руху), odjazd (відправлення), przyjazd (прибуття), opóźnienie (запізнення), przystanek (зупинка). Місто: ulica (вулиця), rynek (головна площа), skrzyżowanie (перехрестя), światła (світлофор), przejście dla pieszych (пішохідний перехід), prosto (прямо), w lewo, w prawo, obok (поруч), pieszo (пішки). Готель: nocleg (ночівля), zarezerwować (забронювати), recepcja (рецепція), pokój jednoosobowy (одномісний номер), pokój dwuosobowy (двомісний номер), klucz (ключ), walizka (валіза), bagaż (багаж).",
+			"example": "Почніть ввічливо словом «Przepraszam». Дорогу пішки питають «Jak dojść do», а транспортом «Jak dojechać do». Прислухайтеся до слів najpierw (спочатку), potem (потім) і na końcu (наприкінці). У касі скажіть, куди, який квиток і коли: «Poproszę bilet ulgowy do Lublina na jutro». У розкладах уважно читайте odjazdy і przyjazdy, бо це два різні списки. На рецепції готелю скажіть «Mam rezerwację na nazwisko Kowalenko» (у мене бронювання на прізвище Коваленко) і спитайте «O której jest śniadanie?» (о котрій сніданок?). Про поїзди також оголошують по гучномовцю, тож слухайте номер перону: «Pociąg do Gdańska wjedzie na tor drugi przy peronie pierwszym» (поїзд на Гданськ прибуде на другу колію біля першого перону).",
+			"mistakes": "Завдання: доповніть речення «Wysiadamy ___ tramwaju na rynku». Розв’язання: про вихід кажуть z із родовим, а про посадку do. Дієслово wysiadamy, отже бракує z. Відповідь: z. Спробуйте самі: «Wsiadamy ___ autobusu». (Відповідь: do.)",
+			"practice": "Кажуть «jadę pociągiem», а не «idę pociągiem»: iść означає йти пішки, хоч українське «іду поїздом» теж буває в розмові. Dworzec це вокзал, а не двірець чи палац. Rynek часто є головною площею міста. Pokój означає і кімнату, і мир. Залізничний перон називають peron, а не przystanek. Слово bagaż зазвичай уживають в однині. Родовий від dworzec це dworca, а від peron це peronu: «do dworca», «z peronu drugiego».",
+			"related": "Де, куди, звідки: w, na, do, z, od, u (#72); Доконаний і недоконаний вид (#85); Оголошення, розклади та запитання до тексту (#207)"
+		}
+	}
+}
