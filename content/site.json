@@ -1,64 +1,66 @@
 {
-	"name": "Polish",
-	"title": "Polish | Learn it, practise it, prove it",
-	"description": "Polish for Ukrainian school students: {theories} lessons on spelling, grammar, words and reading, explained in Ukrainian and English, with practice.",
+	"name": "Польська мова",
+	"title": "Польська мова | Вивчайте й практикуйтеся",
+	"description": "Польська для школярів. У програмі {theories} уроків з правопису, граматики, лексики й читання українською та англійською.",
 	"siteUrl": "https://polish.webart.work",
 	"image": "/seo/cover.jpg",
-	"logo": "/logo.svg",
+	"logo": "/logo.png",
 	"foldAccents": true,
 	"pages": {
 		"/theory": {
-			"title": "Polish theories",
-			"description": "Explore all {theories} Polish theories across {topics} topics, short and detailed.",
-			"image": "/seo/cover.jpg"
+			"title": "Теорії з польської мови",
+			"description": "Читайте уроки з правопису, граматики, лексики й читання з короткими та докладними поясненнями.",
+			"image": "/seo/theory.jpg"
 		},
 		"/theory/print/short": {
-			"title": "Print short Polish theories",
-			"robots": "noindex, nofollow"
+			"title": "Короткі теорії з польської мови",
+			"robots": "noindex, nofollow",
+			"image": "/seo/theory.jpg"
 		},
 		"/theory/print/full": {
-			"title": "Print full Polish theories",
-			"robots": "noindex, nofollow"
+			"title": "Повні теорії з польської мови",
+			"robots": "noindex, nofollow",
+			"image": "/seo/theory.jpg"
 		},
 		"/practice": {
-			"title": "Polish practice",
-			"description": "Polish questions on every lesson, checked instantly, with a rating that follows your progress.",
-			"image": "/seo/cover.jpg"
+			"title": "Практика з польської мови",
+			"description": "Виконуйте вправи з польської мови й одразу отримуйте результат.",
+			"image": "/seo/practice.jpg"
 		},
 		"/climb": {
-			"title": "Polish climb",
-			"description": "Polish questions matched to your rank: answer one and you climb, miss one and you drop.",
-			"image": "/seo/cover.jpg"
+			"title": "Сходження",
+			"description": "Відповідайте на запитання відповідно до вашого рейтингу й просувайтеся далі.",
+			"image": "/seo/climb.jpg"
 		},
 		"/world": {
-			"title": "Polish World",
-			"description": "Walk through a hall with a room for every topic: read the theories and answer questions at the tables.",
-			"image": "/seo/cover.jpg"
+			"title": "Світ польської мови",
+			"description": "Відвідуйте тематичні зали, читайте теорії та відповідайте на запитання.",
+			"image": "/seo/world.jpg"
 		},
 		"/privacy": {
-			"title": "Privacy policy",
-			"description": "How Polish handles account information and study progress.",
-			"image": "/seo/cover.jpg"
+			"title": "Політика конфіденційності",
+			"description": "Як ми обробляємо дані облікового запису й навчального прогресу.",
+			"image": "/seo/privacy.jpg"
 		},
 		"/support": {
-			"title": "Support",
-			"description": "Contact the Polish learning platform team.",
-			"image": "/seo/cover.jpg"
+			"title": "Підтримка",
+			"description": "Зв’яжіться з командою навчальної платформи.",
+			"image": "/seo/support.jpg"
 		},
 		"/licenses": {
-			"title": "Licenses and credits",
-			"description": "Software licenses and credits for Polish.",
-			"image": "/seo/cover.jpg"
+			"title": "Ліцензії та подяки",
+			"description": "Ліцензії програмного забезпечення та подяки авторам.",
+			"image": "/seo/licenses.jpg"
 		},
 		"/sign-in": {
-			"title": "Sign in",
+			"title": "Увійти",
 			"robots": "noindex, nofollow",
-			"image": "/seo/cover.jpg"
+			"image": "/seo/sign-in.jpg"
 		},
 		"/profile": {
-			"title": "Your Polish profile",
+			"title": "Ваш профіль",
 			"robots": "noindex, nofollow",
-			"image": "/seo/cover.jpg"
+			"image": "/seo/profile.jpg"
 		}
 	}
 }
